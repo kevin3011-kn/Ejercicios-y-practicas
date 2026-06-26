@@ -1,0 +1,32 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 28/03/2024, 9:50:16 p. m.
+    Author     : RONALDO
+*/
+
+.contenedor {
+            display: flex;
+            flex-direction: column; /* Organiza los hijos en columna */
+            justify-content: center; /* Centra horizontalmente */
+            align-items: center; /* Centra verticalmente */
+            height: 80vh; /* Altura completa de la ventana del navegador */
+            gap: 20px; /* Espacio entre los botones */
+           }
+
+td {
+            text-align: center;
+            vertical-align: middle; 
+   }
+body{
+     background: #CA6F1E;
+     
+    }
+td { 
+    background: black;
+   }
+th { 
+    background: #D4AC0D;
+   }

@@ -1,0 +1,34 @@
+body {
+            font-family: Arial, sans-serif;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 1.2em;
+            min-width: 400px;
+        }
+        table th, table td {
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            text-align: left;
+            color: #00bfa6;
+        }
+        table th {
+            background-color: #0000;
+        }
+        table tbody tr:nth-of-type(even) {
+            background-color: #0000;
+        }
+        .btn {
+            background-color: #ffffff;
+            color: #00bfa6;
+            padding: 10px 20px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+            cursor: pointer;
+            border: none;
+            font-size: 1em;
+        }

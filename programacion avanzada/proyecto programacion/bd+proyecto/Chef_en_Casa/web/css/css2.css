@@ -1,0 +1,93 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #00bfa6;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.login-form {
+    background-color: #ffffff;
+    padding: 50px 80px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 400px; /* Ajusta el ancho según tu diseño */
+    width: 100%;
+    box-sizing: border-box; /* Para incluir el padding en el ancho */
+    margin-top: 50px; /* Espacio opcional desde la parte superior */
+}
+
+.login-form h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+.input-container {
+    position: relative;
+    right: 20px;
+    margin-bottom: 20px;
+}
+
+.input-container .icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #00bfa6;
+}
+
+.input-container input {
+    width: 100%;
+    padding: 10px 10px 10px 40px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #00bfa6;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px; /* Espacio opcional entre input y botón */
+}
+
+button:hover {
+    background-color: #009e8b;
+}
+
+.registrarse {
+    margin-top: 20px;
+    color: #333;
+}
+
+.registrarse a {
+    color: #00bfa6;
+    text-decoration: none;
+}
+
+.registrarse a:hover {
+    text-decoration: underline;
+}
+.logo {
+  position: absolute;
+  top: 1px;
+  right: 35cm;
+  width: 200px; /* Ajusta el tamaño según tus necesidades */
+  height: auto;
+  
+  }
+.logo2 {
+  position: absolute;
+  top: 62px;
+  right: 17cm;
+  width: 50px; /* Ajusta el tamaño según tus necesidades */
+  height: auto;
+}

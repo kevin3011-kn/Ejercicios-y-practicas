@@ -1,0 +1,112 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 24 sep. 2023, 11:02:17 a. m.
+    Author     : Rodrigo
+*/
+body {
+    margin-left: 0px;
+}
+
+#cabecera {
+    position: fixed;
+    padding: 5px;
+    z-index: 999;
+    width: 100%;
+    margin-top: 0px;
+    margin-left: 0px;
+    background-color: #000000;
+    top: 0;
+}
+
+#contenido {
+    text-align: center;
+    margin-left: 35%;
+    margin-right: 35%;
+    padding: 20px;
+    width: 30%;
+    margin-top: 13%;
+    background-color: #0ABBD3;
+    border: 20px inset #000;
+}
+
+#contenido h1 {
+    font-size: 30px;
+    display: inline-block;
+}
+
+#contenido p {
+    margin-left: 20px;
+    text-align: left;
+}
+
+#figura {
+    background-color: #9933ff;
+}
+
+#enviar {
+    background-color: #ffff00;
+}
+
+
+
+#cabecera h1 {
+    color: #ffffff;
+    text-align: center;
+}
+
+#principal {
+    display: inherit;
+    margin-top: 0px;
+    margin-left: 0px;
+    padding: 0px;
+}
+
+#pie{
+    position: fixed;
+    background-color: #35362f;
+    bottom: 0px;
+    padding: 20px;
+    margin-top: 10px;
+    width: 100%;
+    text-align: center;
+}
+
+#pie span {
+    text-align: center;
+    color: #00cc00;
+    font-weight: bold;
+}
+
+#resultados {
+    text-align: center;
+    margin-left: 35%;
+    margin-right: 35%;
+    padding: 5px;
+    width: 30%;
+    margin-top: 13%;
+    background-color: #ff9999;
+    border: 2px solid #000;
+}
+
+#resultados h1 {
+    font-size: 30px;
+    display: inline-block;
+}
+
+#resultados p {
+    margin-left: 20px;
+    text-align: left;
+}
+
+#regresar {
+    background-color: #330066 
+}
+
+#regresar a {
+    text-decoration: none;
+    color: #ffffff;
+ 
+}

@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="hojaestilos.css" type="text/css" media="screen">
+    <title>Calculadora Geométrica</title>
+</head>
+<body>
+    <div id="principal">
+    <div id="cabecera">
+        <h1>Bienvenidos esta pagina calcula el area y perimetro de figuras geometricas</h1>
+    </div>
+    <div id="contenido">
+    <h1>Calculadora de Área y Perímetro</h1>
+    <form action="ServletFiguras" method="post">
+        <p><label for="figura">Selecciona una figura:</label>
+        <select id="figura" name="figura">
+            <option value="circulo">Círculo</option>
+            <option value="triangulo">Triángulo</option>
+            <option value="cuadrado">Cuadrado</option>
+            </select></p>
+        <div id="inputContainer"></div>
+        <br>
+        <input id="enviar" type="submit" value="Calcular">
+    </form>
+    
+    <script>
+        // JavaScript para mostrar campos de entrada adicionales según la figura seleccionada
+        const figuraSelect = document.getElementById("figura");
+        const inputContainer = document.getElementById("inputContainer");
+
+        figuraSelect.addEventListener("change", () => {
+            const figuraSeleccionada = figuraSelect.value;
+            inputContainer.innerHTML = ""; // Limpiar los campos de entrada previos
+
+            if (figuraSeleccionada === "circulo") {
+                inputContainer.innerHTML = `
+                    <label for="radio">Radio del círculo:</label>
+                    <input type="number" id="radio" name="radio" required>
+                `;
+            } else if (figuraSeleccionada === "triangulo") {
+                inputContainer.innerHTML = `
+                    <label for="base">Base del triángulo:</label>
+                    <input type="number" id="base" name="base" required>
+                    <br>
+                    <label for="altura">Altura del triángulo:</label>
+                    <input type="number" id="altura" name="altura" required>
+                `;
+            } else if (figuraSeleccionada === "cuadrado") {
+                inputContainer.innerHTML = `
+                    <label for="lado">Lado del cuadrado:</label>
+                    <input type="number" id="lado" name="lado" required>
+                `;
+            }
+        });
+    </script>
+    </div>
+    </div>
+    <footer id="pie"><span>Diseñado por Rodrigo Alonso Figueroa Burgos</span>
+        <br><span>Codigo Estudiantil: 20222020218</span>
+        <br><span>Universidad Distrital Francisco José de Caldas</span>
+    </footer>
+</body>
+</html>

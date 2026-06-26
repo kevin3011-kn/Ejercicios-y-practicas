@@ -1,0 +1,57 @@
+package co.edu.udistrital.model;
+
+public abstract class Empleado {
+	protected String nombre;
+    protected int edad;
+    protected int cedula;
+ 
+
+    public Empleado(String nombre, int edad,int cedula,double salario) {
+        this.nombre = nombre;
+        this.edad = edad;
+        this.cedula = cedula;
+       
+    }
+
+    // Getters y setters 
+    
+    
+    public String getNombre() {
+		return nombre;
+	}
+
+	public void setNombre(String nombre) {
+		this.nombre = nombre;
+	}
+
+	public int getEdad() {
+		return edad;
+	}
+
+	public void setEdad(int edad) {
+		this.edad = edad;
+	}
+
+	public int getCedula() {
+		return cedula;
+	}
+
+	public void setCedula(int cedula) {
+		this.cedula = cedula;
+	}
+
+
+	
+	public abstract String calcularSalario();
+
+	@Override
+    public String toString() {
+        return "Nombre=" + nombre 
+        		+"\nedad=" + edad 
+        		+"\ncedula=" + cedula 
+        		 ;
+    }
+}
+
+
+

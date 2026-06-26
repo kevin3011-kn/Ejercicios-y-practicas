@@ -1,0 +1,134 @@
+<! DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<link href="estilos.css" rel="stylesheet" type="text/css">
+	<title> DIRECTORIO EMPRESARIAL </title>
+	<script type="text/javascript" src="funciones.js"></script>
+
+</head>
+
+<body>
+
+ 	<h1 > DIRECTORIO EMPRESARIAL <br><img src="icono.JPEG" align ="center" high ="100" width="100"> </h1>  
+	<br>
+
+	
+<form action="llegada.html" id="frmPersonal" enctype="multipart/form-data" method="get" >
+	<table >
+
+		<tr>
+			<td align = "center" colspan = "8" bgcolor="#a0adc9" >
+
+				 Informacion de la empresa  </td>
+		</tr>
+
+		<tr> 
+			<td> Nombre de la empresa</td>
+			<td  > <input type="text" id="nombre1" name="nombre1"></td>
+			<td> Direccion de su negocio</td> 
+			<td ><input type="text" size="40" id="direccion1" name="direccion1"></td>
+			<td> Barrio </td>
+			<td ><input type="text" id="barrio1" name="barrio1"></td>
+			<td> NIT </td>
+			<td ><input type="text" id="nit1" name="nit1"></td>
+
+
+
+		</tr>
+
+		<tr>
+			<td align = "center" colspan ="8"  bgcolor="#a0adc9" >
+			 Informacion de contacto
+			</td>
+		</tr>
+
+		
+
+		<tr >
+
+			<td> Telefono Fijo</td> 
+			<td><input type="text" id="tel1" name"tel1"></td>
+
+			<td> Telefono Móvil</td> 
+			<td><input type="text" id="tel2" name="tel2"></td>
+			<td>Otros Telefonos:</td>
+			<td><input type="text" id="tel3" name="tel3"></td>
+			<td> Fax</td> 
+			<td><input type="text" id="fax1" name="fax1"></td>
+			
+
+
+
+		</tr>
+		
+		
+		
+		<tr >
+
+			<td> Correo electronico</td> 
+			<td colspan="3"><input type="text" size="50" id="correo1" name="correo1"></td>
+			<td> Segundo Correo electronico </td>
+			<td colspan="3"><input type="text" size="50" id="correo2" name="correo2"></td>
+
+
+		</tr>
+
+		<tr >
+
+			<td> Pagina web</td> 
+			<td colspan="3"><input type="text" size="50" id="pagina1" name="pagina1"></td>
+			<td> Otras paginas Web relacionadas con su negocio</td>
+			<td colspan="3"><input type="text" size="50" id="pagina2" name="pagina2"></td>
+
+
+		</tr> 
+
+		<tr >
+
+			<td> Horario</td> 
+			<td><input type="text" id="horario1" name="horario1"></td>
+			<td> A que sector va dirigido </td>
+			<td ><input type="text" id="sector1" name="sector1"></td>
+			<td> Que tipo de producto se va a vender</td>
+			<td ><input type="text" id="tipo1" name="tipo1"></td>
+			
+
+		</tr>
+
+		<tr>
+			<td align = "center" colspan ="8"  bgcolor="#a0adc9" >
+			 Descripcion de la Empresa
+			</td>
+		</tr>
+		<tr>
+
+			<td> Realice una breve descripcion de su empresa</td> 
+			<td colspan ="3"><textarea size ="40" id="descripcion1" name="descripcion1"></textarea></td>
+			<td> Mencione los servicios que va a brindar su empresa</td> 
+			<td colspan ="3"><textarea col="2" id="servicios1" name="servicios1"></textarea></td>
+	
+		</tr>
+	
+	</table>
+
+
+	<h3><b> *CAMPOS OBLIGATORIOS</b></h3><br>
+
+	<input type="checkbox" id="confirmacion" name="confirmacion"><b>Acepto el tratamiento de mis datos para<br> gestion del directorio empresarial.</b><br>
+
+	<h4> Acepto recibir comunicaciones comerciales o cualquien informacion<br> importante con el fin de tener una comunicacion acerca de algun tema en especifico.</h4>
+		<input type="radio" name="uno">SI
+		<input type="radio" name="uno">NO
+		
+		<br>
+		<br>
+		<input type="submit" value="enviar" onclick="validar()"></input>
+
+
+</form>
+
+
+</body>
+
+</html>

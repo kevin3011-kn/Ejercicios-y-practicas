@@ -1,0 +1,28 @@
+package promedio;
+
+import java.io.*;
+
+
+public class calculo {
+	public static void main(String arg[]) throws IOException{
+		BufferedReader in = new BufferedReader(new InputStreamReader(System.in));
+		
+		funcion estudiante1 = new funcion();
+		funcion estudiante2 = new funcion();
+		funcion estudiante3 = new funcion();
+		int retorno=0;
+		
+		
+		//BIENVENIDA
+	    System.out.print("\nBienvenidos, este programa califica el la nota final de un estudiante con base a las tres notas "+"\n");
+	    System.out.print("\ningrese la primer nota\n");
+	    estudiante1.num1 = Float.parseFloat(in.readLine());
+	    System.out.print("\ningrese la primer nota\n");
+	    estudiante2.num2 = Float.parseFloat(in.readLine());
+	    System.out.print("\ningrese la primer nota\n");
+	    estudiante3.num3 = Float.parseFloat(in.readLine());
+		
+		
+	}
+
+}

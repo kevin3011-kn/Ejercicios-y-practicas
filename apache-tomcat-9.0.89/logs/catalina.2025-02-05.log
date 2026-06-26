@@ -1,0 +1,974 @@
+05-Feb-2025 16:05:28.664 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nombre de la versión del servidor: Apache Tomcat/9.0.89
+05-Feb-2025 16:05:28.669 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:                      May 3 2024 20:22:11 UTC
+05-Feb-2025 16:05:28.669 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Número de versión de servidor:     9.0.89.0
+05-Feb-2025 16:05:28.671 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:                           Windows 11
+05-Feb-2025 16:05:28.671 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Versión de Systema Operativo:      10.0
+05-Feb-2025 16:05:28.671 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Arquitectura:                      amd64
+05-Feb-2025 16:05:28.671 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:                         C:\Program Files\Java\jdk-21
+05-Feb-2025 16:05:28.671 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:                       21.0.2+13-LTS-58
+05-Feb-2025 16:05:28.671 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Vededor JVM:                       Oracle Corporation
+05-Feb-2025 16:05:28.671 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:                     C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89
+05-Feb-2025 16:05:28.671 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:                     C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89
+05-Feb-2025 16:05:28.689 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.lang=ALL-UNNAMED
+05-Feb-2025 16:05:28.689 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.io=ALL-UNNAMED
+05-Feb-2025 16:05:28.689 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.util=ALL-UNNAMED
+05-Feb-2025 16:05:28.689 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+05-Feb-2025 16:05:28.689 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+05-Feb-2025 16:05:28.689 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.util.logging.config.file=C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\logging.properties
+05-Feb-2025 16:05:28.689 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+05-Feb-2025 16:05:28.689 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dhttp.nonProxyHosts=localhost|127.0.0.1|kevin
+05-Feb-2025 16:05:28.689 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djdk.tls.ephemeralDHKeySize=2048
+05-Feb-2025 16:05:28.689 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+05-Feb-2025 16:05:28.689 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dignore.endorsed.dirs=
+05-Feb-2025 16:05:28.689 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dcatalina.base=C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89
+05-Feb-2025 16:05:28.689 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dcatalina.home=C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89
+05-Feb-2025 16:05:28.689 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.io.tmpdir=C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\temp
+05-Feb-2025 16:05:28.737 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Cargada la biblioteca nativa APR de Apache Tomcat [1.3.0] con la versión APR [1.7.4].
+05-Feb-2025 16:05:28.737 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Capacidades APR: IPv6 [true], enviar fichero [true], aceptar filtros [false], aleatorio [true], UDS [true].
+05-Feb-2025 16:05:28.737 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+05-Feb-2025 16:05:28.759 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL inicializado correctamente [OpenSSL 3.0.13 30 Jan 2024]
+05-Feb-2025 16:05:29.241 INFO [main] org.apache.coyote.AbstractProtocol.init Inicializando el manejador de protocolo ["http-nio-8080"]
+
+05-Feb-2025 16:05:29.287 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [944] milliseconds
+05-Feb-2025 16:05:29.384 INFO [main] org.apache.catalina.core.StandardService.startInternal Arrancando servicio [Catalina]
+05-Feb-2025 16:05:29.384 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.89]
+05-Feb-2025 16:05:29.398 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa.xml]
+05-Feb-2025 16:05:29.418 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/Chef_en_Casa] in deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa.xml] has been ignored
+05-Feb-2025 16:05:29.464 SEVERE [main] org.apache.catalina.startup.HostConfig.deployDescriptor Error durante el despliegue del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa.xml]
+	java.lang.IllegalStateException: Error starting child
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:602)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:571)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:603)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:680)
+		at org.apache.catalina.startup.HostConfig$DeployDescriptor.run(HostConfig.java:1844)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+		at org.apache.catalina.startup.HostConfig.deployDescriptors(HostConfig.java:575)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:466)
+		at org.apache.catalina.startup.HostConfig.start(HostConfig.java:1584)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:312)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:114)
+		at org.apache.catalina.util.LifecycleBase.setStateInternal(LifecycleBase.java:402)
+		at org.apache.catalina.util.LifecycleBase.setState(LifecycleBase.java:345)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:776)
+		at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:721)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1203)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1193)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:749)
+		at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:211)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardService.startInternal(StandardService.java:415)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:878)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:735)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:345)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+	Caused by: org.apache.catalina.LifecycleException: Failed to start component [org.apache.catalina.webresources.StandardRoot@62833051]
+		at org.apache.catalina.util.LifecycleBase.handleSubClassException(LifecycleBase.java:419)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:186)
+		at org.apache.catalina.core.StandardContext.resourcesStart(StandardContext.java:4120)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4242)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:599)
+		... 35 more
+	Caused by: java.lang.IllegalArgumentException: The main resource set specified [C:\Users\kevin\Videos\programacion\Chef_en_Casa\build\web] is not a directory or war file, or is not readable (it does not exist or permissions to access it are missing)
+		at org.apache.catalina.webresources.StandardRoot.createMainResourceSet(StandardRoot.java:749)
+		at org.apache.catalina.webresources.StandardRoot.startInternal(StandardRoot.java:707)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		... 39 more
+05-Feb-2025 16:05:29.476 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa.xml] has finished in [71] ms
+05-Feb-2025 16:05:29.478 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa1.xml]
+05-Feb-2025 16:05:29.481 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/Chef_en_Casa1] in deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa1.xml] has been ignored
+05-Feb-2025 16:05:29.492 SEVERE [main] org.apache.catalina.startup.HostConfig.deployDescriptor Error durante el despliegue del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa1.xml]
+	java.lang.IllegalStateException: Error starting child
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:602)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:571)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:603)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:680)
+		at org.apache.catalina.startup.HostConfig$DeployDescriptor.run(HostConfig.java:1844)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+		at org.apache.catalina.startup.HostConfig.deployDescriptors(HostConfig.java:575)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:466)
+		at org.apache.catalina.startup.HostConfig.start(HostConfig.java:1584)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:312)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:114)
+		at org.apache.catalina.util.LifecycleBase.setStateInternal(LifecycleBase.java:402)
+		at org.apache.catalina.util.LifecycleBase.setState(LifecycleBase.java:345)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:776)
+		at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:721)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1203)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1193)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:749)
+		at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:211)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardService.startInternal(StandardService.java:415)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:878)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:735)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:345)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+	Caused by: org.apache.catalina.LifecycleException: Failed to start component [org.apache.catalina.webresources.StandardRoot@766653e6]
+		at org.apache.catalina.util.LifecycleBase.handleSubClassException(LifecycleBase.java:419)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:186)
+		at org.apache.catalina.core.StandardContext.resourcesStart(StandardContext.java:4120)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4242)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:599)
+		... 35 more
+	Caused by: java.lang.IllegalArgumentException: The main resource set specified [C:\Users\kevin\Pictures\proyecto programacion\proyectoult\Chef_en_Casa\build\web] is not a directory or war file, or is not readable (it does not exist or permissions to access it are missing)
+		at org.apache.catalina.webresources.StandardRoot.createMainResourceSet(StandardRoot.java:749)
+		at org.apache.catalina.webresources.StandardRoot.startInternal(StandardRoot.java:707)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		... 39 more
+05-Feb-2025 16:05:29.562 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa1.xml] has finished in [84] ms
+05-Feb-2025 16:05:29.562 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Gym_agenda.xml]
+05-Feb-2025 16:05:29.565 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/Gym_agenda] in deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Gym_agenda.xml] has been ignored
+05-Feb-2025 16:05:29.571 WARNING [main] org.apache.tomcat.util.digester.SetPropertiesRule.begin Match [Context] failed to set property [antiJARLocking] to [true]
+05-Feb-2025 16:05:29.575 SEVERE [main] org.apache.catalina.startup.HostConfig.deployDescriptor Error durante el despliegue del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Gym_agenda.xml]
+	java.lang.IllegalStateException: Error starting child
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:602)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:571)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:603)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:680)
+		at org.apache.catalina.startup.HostConfig$DeployDescriptor.run(HostConfig.java:1844)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+		at org.apache.catalina.startup.HostConfig.deployDescriptors(HostConfig.java:575)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:466)
+		at org.apache.catalina.startup.HostConfig.start(HostConfig.java:1584)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:312)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:114)
+		at org.apache.catalina.util.LifecycleBase.setStateInternal(LifecycleBase.java:402)
+		at org.apache.catalina.util.LifecycleBase.setState(LifecycleBase.java:345)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:776)
+		at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:721)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1203)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1193)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:749)
+		at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:211)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardService.startInternal(StandardService.java:415)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:878)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:735)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:345)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+	Caused by: org.apache.catalina.LifecycleException: Failed to start component [org.apache.catalina.webresources.StandardRoot@3b79fd76]
+		at org.apache.catalina.util.LifecycleBase.handleSubClassException(LifecycleBase.java:419)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:186)
+		at org.apache.catalina.core.StandardContext.resourcesStart(StandardContext.java:4120)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4242)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:599)
+		... 35 more
+	Caused by: java.lang.IllegalArgumentException: The main resource set specified [C:\Users\kevin\Documents\NetBeansProjects\Gym_Database\build\web] is not a directory or war file, or is not readable (it does not exist or permissions to access it are missing)
+		at org.apache.catalina.webresources.StandardRoot.createMainResourceSet(StandardRoot.java:749)
+		at org.apache.catalina.webresources.StandardRoot.startInternal(StandardRoot.java:707)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		... 39 more
+05-Feb-2025 16:05:29.644 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Gym_agenda.xml] has finished in [81] ms
+05-Feb-2025 16:05:29.644 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml]
+05-Feb-2025 16:05:29.646 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/webAgenda] in deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml] has been ignored
+05-Feb-2025 16:05:29.651 WARNING [main] org.apache.tomcat.util.digester.SetPropertiesRule.begin Match [Context] failed to set property [antiJARLocking] to [true]
+05-Feb-2025 16:05:29.654 SEVERE [main] org.apache.catalina.startup.HostConfig.deployDescriptor Error durante el despliegue del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml]
+	java.lang.IllegalStateException: Error starting child
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:602)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:571)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:603)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:680)
+		at org.apache.catalina.startup.HostConfig$DeployDescriptor.run(HostConfig.java:1844)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+		at org.apache.catalina.startup.HostConfig.deployDescriptors(HostConfig.java:575)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:466)
+		at org.apache.catalina.startup.HostConfig.start(HostConfig.java:1584)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:312)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:114)
+		at org.apache.catalina.util.LifecycleBase.setStateInternal(LifecycleBase.java:402)
+		at org.apache.catalina.util.LifecycleBase.setState(LifecycleBase.java:345)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:776)
+		at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:721)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1203)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1193)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:749)
+		at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:211)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardService.startInternal(StandardService.java:415)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:878)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:735)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:345)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+	Caused by: org.apache.catalina.LifecycleException: Failed to start component [org.apache.catalina.webresources.StandardRoot@6b6776cb]
+		at org.apache.catalina.util.LifecycleBase.handleSubClassException(LifecycleBase.java:419)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:186)
+		at org.apache.catalina.core.StandardContext.resourcesStart(StandardContext.java:4120)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4242)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:599)
+		... 35 more
+	Caused by: java.lang.IllegalArgumentException: The main resource set specified [C:\Users\kevin\Pictures\webAgenda\build\web] is not a directory or war file, or is not readable (it does not exist or permissions to access it are missing)
+		at org.apache.catalina.webresources.StandardRoot.createMainResourceSet(StandardRoot.java:749)
+		at org.apache.catalina.webresources.StandardRoot.startInternal(StandardRoot.java:707)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		... 39 more
+05-Feb-2025 16:05:29.715 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml] has finished in [71] ms
+05-Feb-2025 16:05:29.716 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\docs] de la aplicación web
+05-Feb-2025 16:05:30.120 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\docs] has finished in [404] ms
+05-Feb-2025 16:05:30.129 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\examples] de la aplicación web
+05-Feb-2025 16:05:30.859 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\examples] has finished in [739] ms
+05-Feb-2025 16:05:30.859 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\host-manager] de la aplicación web
+05-Feb-2025 16:05:30.922 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\host-manager] has finished in [63] ms
+05-Feb-2025 16:05:30.922 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\manager] de la aplicación web
+05-Feb-2025 16:05:30.983 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\manager] has finished in [61] ms
+05-Feb-2025 16:05:30.984 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\ROOT] de la aplicación web
+05-Feb-2025 16:05:31.022 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\ROOT] has finished in [39] ms
+05-Feb-2025 16:05:31.028 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+05-Feb-2025 16:05:31.067 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1778] milliseconds
+05-Feb-2025 16:07:19.363 INFO [main] org.apache.catalina.core.StandardServer.await Se ha recibido un comando de apagado a través del puerto de apagado. Parando la instancia del Servidor.
+05-Feb-2025 16:07:19.364 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+05-Feb-2025 16:07:19.369 INFO [main] org.apache.catalina.core.StandardService.stopInternal Parando servicio [Catalina]
+05-Feb-2025 16:07:19.412 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+05-Feb-2025 16:07:19.424 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+05-Feb-2025 16:14:52.259 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nombre de la versión del servidor: Apache Tomcat/9.0.89
+05-Feb-2025 16:14:52.264 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:                      May 3 2024 20:22:11 UTC
+05-Feb-2025 16:14:52.264 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Número de versión de servidor:     9.0.89.0
+05-Feb-2025 16:14:52.264 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:                           Windows 11
+05-Feb-2025 16:14:52.265 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Versión de Systema Operativo:      10.0
+05-Feb-2025 16:14:52.265 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Arquitectura:                      amd64
+05-Feb-2025 16:14:52.265 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:                         C:\Program Files\Java\jdk-21
+05-Feb-2025 16:14:52.265 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:                       21.0.2+13-LTS-58
+05-Feb-2025 16:14:52.265 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Vededor JVM:                       Oracle Corporation
+05-Feb-2025 16:14:52.266 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:                     C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89
+05-Feb-2025 16:14:52.266 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:                     C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89
+05-Feb-2025 16:14:52.276 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.lang=ALL-UNNAMED
+05-Feb-2025 16:14:52.276 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.io=ALL-UNNAMED
+05-Feb-2025 16:14:52.276 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.util=ALL-UNNAMED
+05-Feb-2025 16:14:52.276 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+05-Feb-2025 16:14:52.276 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+05-Feb-2025 16:14:52.276 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.util.logging.config.file=C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\logging.properties
+05-Feb-2025 16:14:52.278 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+05-Feb-2025 16:14:52.278 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djdk.tls.ephemeralDHKeySize=2048
+05-Feb-2025 16:14:52.278 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+05-Feb-2025 16:14:52.278 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dignore.endorsed.dirs=
+05-Feb-2025 16:14:52.278 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dcatalina.base=C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89
+05-Feb-2025 16:14:52.278 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dcatalina.home=C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89
+05-Feb-2025 16:14:52.278 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.io.tmpdir=C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\temp
+05-Feb-2025 16:14:52.331 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Cargada la biblioteca nativa APR de Apache Tomcat [1.3.0] con la versión APR [1.7.4].
+05-Feb-2025 16:14:52.331 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Capacidades APR: IPv6 [true], enviar fichero [true], aceptar filtros [false], aleatorio [true], UDS [true].
+05-Feb-2025 16:14:52.332 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+05-Feb-2025 16:14:52.355 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL inicializado correctamente [OpenSSL 3.0.13 30 Jan 2024]
+05-Feb-2025 16:14:52.791 INFO [main] org.apache.coyote.AbstractProtocol.init Inicializando el manejador de protocolo ["http-nio-8080"]
+
+05-Feb-2025 16:14:52.828 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [947] milliseconds
+05-Feb-2025 16:14:52.943 INFO [main] org.apache.catalina.core.StandardService.startInternal Arrancando servicio [Catalina]
+05-Feb-2025 16:14:52.944 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.89]
+05-Feb-2025 16:14:52.975 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa.xml]
+05-Feb-2025 16:14:53.011 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/Chef_en_Casa] in deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa.xml] has been ignored
+05-Feb-2025 16:14:53.081 SEVERE [main] org.apache.catalina.startup.HostConfig.deployDescriptor Error durante el despliegue del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa.xml]
+	java.lang.IllegalStateException: Error starting child
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:602)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:571)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:603)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:680)
+		at org.apache.catalina.startup.HostConfig$DeployDescriptor.run(HostConfig.java:1844)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+		at org.apache.catalina.startup.HostConfig.deployDescriptors(HostConfig.java:575)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:466)
+		at org.apache.catalina.startup.HostConfig.start(HostConfig.java:1584)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:312)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:114)
+		at org.apache.catalina.util.LifecycleBase.setStateInternal(LifecycleBase.java:402)
+		at org.apache.catalina.util.LifecycleBase.setState(LifecycleBase.java:345)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:776)
+		at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:721)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1203)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1193)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:749)
+		at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:211)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardService.startInternal(StandardService.java:415)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:878)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:735)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:345)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+	Caused by: org.apache.catalina.LifecycleException: Failed to start component [org.apache.catalina.webresources.StandardRoot@420a85c4]
+		at org.apache.catalina.util.LifecycleBase.handleSubClassException(LifecycleBase.java:419)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:186)
+		at org.apache.catalina.core.StandardContext.resourcesStart(StandardContext.java:4120)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4242)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:599)
+		... 35 more
+	Caused by: java.lang.IllegalArgumentException: The main resource set specified [C:\Users\kevin\Videos\programacion\Chef_en_Casa\build\web] is not a directory or war file, or is not readable (it does not exist or permissions to access it are missing)
+		at org.apache.catalina.webresources.StandardRoot.createMainResourceSet(StandardRoot.java:749)
+		at org.apache.catalina.webresources.StandardRoot.startInternal(StandardRoot.java:707)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		... 39 more
+05-Feb-2025 16:14:53.109 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa.xml] has finished in [130] ms
+05-Feb-2025 16:14:53.109 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa1.xml]
+05-Feb-2025 16:14:53.111 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/Chef_en_Casa1] in deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa1.xml] has been ignored
+05-Feb-2025 16:14:53.121 SEVERE [main] org.apache.catalina.startup.HostConfig.deployDescriptor Error durante el despliegue del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa1.xml]
+	java.lang.IllegalStateException: Error starting child
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:602)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:571)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:603)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:680)
+		at org.apache.catalina.startup.HostConfig$DeployDescriptor.run(HostConfig.java:1844)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+		at org.apache.catalina.startup.HostConfig.deployDescriptors(HostConfig.java:575)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:466)
+		at org.apache.catalina.startup.HostConfig.start(HostConfig.java:1584)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:312)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:114)
+		at org.apache.catalina.util.LifecycleBase.setStateInternal(LifecycleBase.java:402)
+		at org.apache.catalina.util.LifecycleBase.setState(LifecycleBase.java:345)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:776)
+		at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:721)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1203)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1193)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:749)
+		at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:211)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardService.startInternal(StandardService.java:415)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:878)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:735)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:345)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+	Caused by: org.apache.catalina.LifecycleException: Failed to start component [org.apache.catalina.webresources.StandardRoot@51c693d]
+		at org.apache.catalina.util.LifecycleBase.handleSubClassException(LifecycleBase.java:419)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:186)
+		at org.apache.catalina.core.StandardContext.resourcesStart(StandardContext.java:4120)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4242)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:599)
+		... 35 more
+	Caused by: java.lang.IllegalArgumentException: The main resource set specified [C:\Users\kevin\Pictures\proyecto programacion\proyectoult\Chef_en_Casa\build\web] is not a directory or war file, or is not readable (it does not exist or permissions to access it are missing)
+		at org.apache.catalina.webresources.StandardRoot.createMainResourceSet(StandardRoot.java:749)
+		at org.apache.catalina.webresources.StandardRoot.startInternal(StandardRoot.java:707)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		... 39 more
+05-Feb-2025 16:14:53.397 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa1.xml] has finished in [287] ms
+05-Feb-2025 16:14:53.397 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Gym_agenda.xml]
+05-Feb-2025 16:14:53.398 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/Gym_agenda] in deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Gym_agenda.xml] has been ignored
+05-Feb-2025 16:14:53.405 WARNING [main] org.apache.tomcat.util.digester.SetPropertiesRule.begin Match [Context] failed to set property [antiJARLocking] to [true]
+05-Feb-2025 16:14:53.409 SEVERE [main] org.apache.catalina.startup.HostConfig.deployDescriptor Error durante el despliegue del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Gym_agenda.xml]
+	java.lang.IllegalStateException: Error starting child
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:602)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:571)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:603)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:680)
+		at org.apache.catalina.startup.HostConfig$DeployDescriptor.run(HostConfig.java:1844)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+		at org.apache.catalina.startup.HostConfig.deployDescriptors(HostConfig.java:575)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:466)
+		at org.apache.catalina.startup.HostConfig.start(HostConfig.java:1584)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:312)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:114)
+		at org.apache.catalina.util.LifecycleBase.setStateInternal(LifecycleBase.java:402)
+		at org.apache.catalina.util.LifecycleBase.setState(LifecycleBase.java:345)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:776)
+		at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:721)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1203)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1193)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:749)
+		at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:211)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardService.startInternal(StandardService.java:415)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:878)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:735)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:345)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+	Caused by: org.apache.catalina.LifecycleException: Failed to start component [org.apache.catalina.webresources.StandardRoot@7fc4780b]
+		at org.apache.catalina.util.LifecycleBase.handleSubClassException(LifecycleBase.java:419)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:186)
+		at org.apache.catalina.core.StandardContext.resourcesStart(StandardContext.java:4120)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4242)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:599)
+		... 35 more
+	Caused by: java.lang.IllegalArgumentException: The main resource set specified [C:\Users\kevin\Documents\NetBeansProjects\Gym_Database\build\web] is not a directory or war file, or is not readable (it does not exist or permissions to access it are missing)
+		at org.apache.catalina.webresources.StandardRoot.createMainResourceSet(StandardRoot.java:749)
+		at org.apache.catalina.webresources.StandardRoot.startInternal(StandardRoot.java:707)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		... 39 more
+05-Feb-2025 16:14:53.491 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Gym_agenda.xml] has finished in [93] ms
+05-Feb-2025 16:14:53.491 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml]
+05-Feb-2025 16:14:53.493 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/webAgenda] in deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml] has been ignored
+05-Feb-2025 16:14:53.500 WARNING [main] org.apache.tomcat.util.digester.SetPropertiesRule.begin Match [Context] failed to set property [antiJARLocking] to [true]
+05-Feb-2025 16:14:53.504 SEVERE [main] org.apache.catalina.startup.HostConfig.deployDescriptor Error durante el despliegue del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml]
+	java.lang.IllegalStateException: Error starting child
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:602)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:571)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:603)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:680)
+		at org.apache.catalina.startup.HostConfig$DeployDescriptor.run(HostConfig.java:1844)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+		at org.apache.catalina.startup.HostConfig.deployDescriptors(HostConfig.java:575)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:466)
+		at org.apache.catalina.startup.HostConfig.start(HostConfig.java:1584)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:312)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:114)
+		at org.apache.catalina.util.LifecycleBase.setStateInternal(LifecycleBase.java:402)
+		at org.apache.catalina.util.LifecycleBase.setState(LifecycleBase.java:345)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:776)
+		at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:721)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1203)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1193)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:749)
+		at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:211)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardService.startInternal(StandardService.java:415)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:878)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:735)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:345)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+	Caused by: org.apache.catalina.LifecycleException: Failed to start component [org.apache.catalina.webresources.StandardRoot@6b6776cb]
+		at org.apache.catalina.util.LifecycleBase.handleSubClassException(LifecycleBase.java:419)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:186)
+		at org.apache.catalina.core.StandardContext.resourcesStart(StandardContext.java:4120)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4242)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:599)
+		... 35 more
+	Caused by: java.lang.IllegalArgumentException: The main resource set specified [C:\Users\kevin\Pictures\webAgenda\build\web] is not a directory or war file, or is not readable (it does not exist or permissions to access it are missing)
+		at org.apache.catalina.webresources.StandardRoot.createMainResourceSet(StandardRoot.java:749)
+		at org.apache.catalina.webresources.StandardRoot.startInternal(StandardRoot.java:707)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		... 39 more
+05-Feb-2025 16:14:53.604 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml] has finished in [113] ms
+05-Feb-2025 16:14:53.606 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\docs] de la aplicación web
+05-Feb-2025 16:14:54.058 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\docs] has finished in [453] ms
+05-Feb-2025 16:14:54.058 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\examples] de la aplicación web
+05-Feb-2025 16:14:54.795 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\examples] has finished in [737] ms
+05-Feb-2025 16:14:54.795 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\host-manager] de la aplicación web
+05-Feb-2025 16:14:54.871 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\host-manager] has finished in [75] ms
+05-Feb-2025 16:14:54.871 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\manager] de la aplicación web
+05-Feb-2025 16:14:54.936 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\manager] has finished in [65] ms
+05-Feb-2025 16:14:54.937 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\ROOT] de la aplicación web
+05-Feb-2025 16:14:54.982 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\ROOT] has finished in [46] ms
+05-Feb-2025 16:14:54.992 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+05-Feb-2025 16:14:55.038 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2208] milliseconds
+05-Feb-2025 16:20:08.111 INFO [http-nio-8080-exec-1] org.apache.catalina.startup.HostConfig.undeploy Repliegue (undeploy) de la aplicación web que tiene como trayectoria de contexto [/webAgenda]
+05-Feb-2025 16:20:08.147 INFO [http-nio-8080-exec-5] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml]
+05-Feb-2025 16:20:08.148 WARNING [http-nio-8080-exec-5] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/webAgenda] in deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml] has been ignored
+05-Feb-2025 16:20:08.154 WARNING [http-nio-8080-exec-5] org.apache.tomcat.util.digester.SetPropertiesRule.begin Match [Context] failed to set property [antiJARLocking] to [true]
+05-Feb-2025 16:20:08.889 INFO [http-nio-8080-exec-5] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+05-Feb-2025 16:20:08.894 INFO [http-nio-8080-exec-5] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml] has finished in [747] ms
+05-Feb-2025 16:20:08.902 INFO [http-nio-8080-exec-2] org.apache.catalina.util.LifecycleBase.start The start() method was called on component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/webAgenda]] after start() had already been called. The second call will be ignored.
+05-Feb-2025 16:21:19.475 INFO [http-nio-8080-exec-12] org.apache.catalina.core.StandardContext.reload Ha comenzado la recarga de Contexto [/webAgenda]
+05-Feb-2025 16:21:20.062 INFO [http-nio-8080-exec-12] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+05-Feb-2025 16:21:20.066 INFO [http-nio-8080-exec-12] org.apache.catalina.core.StandardContext.reload Se ha completado la recarga de este Contexto
+05-Feb-2025 16:21:28.819 INFO [main] org.apache.catalina.core.StandardServer.await Se ha recibido un comando de apagado a través del puerto de apagado. Parando la instancia del Servidor.
+05-Feb-2025 16:21:28.819 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+05-Feb-2025 16:21:28.824 INFO [main] org.apache.catalina.core.StandardService.stopInternal Parando servicio [Catalina]
+05-Feb-2025 16:21:28.849 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+05-Feb-2025 16:21:28.861 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+05-Feb-2025 16:22:20.895 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nombre de la versión del servidor: Apache Tomcat/9.0.89
+05-Feb-2025 16:22:20.902 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:                      May 3 2024 20:22:11 UTC
+05-Feb-2025 16:22:20.902 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Número de versión de servidor:     9.0.89.0
+05-Feb-2025 16:22:20.902 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:                           Windows 11
+05-Feb-2025 16:22:20.902 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Versión de Systema Operativo:      10.0
+05-Feb-2025 16:22:20.902 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Arquitectura:                      amd64
+05-Feb-2025 16:22:20.903 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:                         C:\Program Files\Java\jdk-21
+05-Feb-2025 16:22:20.903 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:                       21.0.2+13-LTS-58
+05-Feb-2025 16:22:20.903 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Vededor JVM:                       Oracle Corporation
+05-Feb-2025 16:22:20.903 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:                     C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89
+05-Feb-2025 16:22:20.903 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:                     C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89
+05-Feb-2025 16:22:20.915 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.lang=ALL-UNNAMED
+05-Feb-2025 16:22:20.917 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.io=ALL-UNNAMED
+05-Feb-2025 16:22:20.917 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.util=ALL-UNNAMED
+05-Feb-2025 16:22:20.917 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+05-Feb-2025 16:22:20.917 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+05-Feb-2025 16:22:20.917 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.util.logging.config.file=C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\logging.properties
+05-Feb-2025 16:22:20.917 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+05-Feb-2025 16:22:20.917 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djdk.tls.ephemeralDHKeySize=2048
+05-Feb-2025 16:22:20.917 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+05-Feb-2025 16:22:20.917 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dignore.endorsed.dirs=
+05-Feb-2025 16:22:20.917 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dcatalina.base=C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89
+05-Feb-2025 16:22:20.917 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dcatalina.home=C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89
+05-Feb-2025 16:22:20.917 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.io.tmpdir=C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\temp
+05-Feb-2025 16:22:20.951 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Cargada la biblioteca nativa APR de Apache Tomcat [1.3.0] con la versión APR [1.7.4].
+05-Feb-2025 16:22:20.951 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Capacidades APR: IPv6 [true], enviar fichero [true], aceptar filtros [false], aleatorio [true], UDS [true].
+05-Feb-2025 16:22:20.952 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+05-Feb-2025 16:22:20.965 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL inicializado correctamente [OpenSSL 3.0.13 30 Jan 2024]
+05-Feb-2025 16:22:21.472 INFO [main] org.apache.coyote.AbstractProtocol.init Inicializando el manejador de protocolo ["http-nio-8080"]
+
+05-Feb-2025 16:22:21.512 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [937] milliseconds
+05-Feb-2025 16:22:21.614 INFO [main] org.apache.catalina.core.StandardService.startInternal Arrancando servicio [Catalina]
+05-Feb-2025 16:22:21.614 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.89]
+05-Feb-2025 16:22:21.631 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa.xml]
+05-Feb-2025 16:22:21.659 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/Chef_en_Casa] in deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa.xml] has been ignored
+05-Feb-2025 16:22:21.707 SEVERE [main] org.apache.catalina.startup.HostConfig.deployDescriptor Error durante el despliegue del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa.xml]
+	java.lang.IllegalStateException: Error starting child
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:602)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:571)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:603)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:680)
+		at org.apache.catalina.startup.HostConfig$DeployDescriptor.run(HostConfig.java:1844)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+		at org.apache.catalina.startup.HostConfig.deployDescriptors(HostConfig.java:575)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:466)
+		at org.apache.catalina.startup.HostConfig.start(HostConfig.java:1584)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:312)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:114)
+		at org.apache.catalina.util.LifecycleBase.setStateInternal(LifecycleBase.java:402)
+		at org.apache.catalina.util.LifecycleBase.setState(LifecycleBase.java:345)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:776)
+		at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:721)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1203)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1193)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:749)
+		at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:211)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardService.startInternal(StandardService.java:415)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:878)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:735)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:345)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+	Caused by: org.apache.catalina.LifecycleException: Failed to start component [org.apache.catalina.webresources.StandardRoot@3ddc6915]
+		at org.apache.catalina.util.LifecycleBase.handleSubClassException(LifecycleBase.java:419)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:186)
+		at org.apache.catalina.core.StandardContext.resourcesStart(StandardContext.java:4120)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4242)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:599)
+		... 35 more
+	Caused by: java.lang.IllegalArgumentException: The main resource set specified [C:\Users\kevin\Videos\programacion\Chef_en_Casa\build\web] is not a directory or war file, or is not readable (it does not exist or permissions to access it are missing)
+		at org.apache.catalina.webresources.StandardRoot.createMainResourceSet(StandardRoot.java:749)
+		at org.apache.catalina.webresources.StandardRoot.startInternal(StandardRoot.java:707)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		... 39 more
+05-Feb-2025 16:22:21.744 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa.xml] has finished in [106] ms
+05-Feb-2025 16:22:21.744 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa1.xml]
+05-Feb-2025 16:22:21.746 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/Chef_en_Casa1] in deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa1.xml] has been ignored
+05-Feb-2025 16:22:21.756 SEVERE [main] org.apache.catalina.startup.HostConfig.deployDescriptor Error durante el despliegue del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa1.xml]
+	java.lang.IllegalStateException: Error starting child
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:602)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:571)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:603)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:680)
+		at org.apache.catalina.startup.HostConfig$DeployDescriptor.run(HostConfig.java:1844)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+		at org.apache.catalina.startup.HostConfig.deployDescriptors(HostConfig.java:575)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:466)
+		at org.apache.catalina.startup.HostConfig.start(HostConfig.java:1584)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:312)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:114)
+		at org.apache.catalina.util.LifecycleBase.setStateInternal(LifecycleBase.java:402)
+		at org.apache.catalina.util.LifecycleBase.setState(LifecycleBase.java:345)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:776)
+		at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:721)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1203)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1193)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:749)
+		at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:211)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardService.startInternal(StandardService.java:415)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:878)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:735)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:345)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+	Caused by: org.apache.catalina.LifecycleException: Failed to start component [org.apache.catalina.webresources.StandardRoot@34f6515b]
+		at org.apache.catalina.util.LifecycleBase.handleSubClassException(LifecycleBase.java:419)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:186)
+		at org.apache.catalina.core.StandardContext.resourcesStart(StandardContext.java:4120)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4242)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:599)
+		... 35 more
+	Caused by: java.lang.IllegalArgumentException: The main resource set specified [C:\Users\kevin\Pictures\proyecto programacion\proyectoult\Chef_en_Casa\build\web] is not a directory or war file, or is not readable (it does not exist or permissions to access it are missing)
+		at org.apache.catalina.webresources.StandardRoot.createMainResourceSet(StandardRoot.java:749)
+		at org.apache.catalina.webresources.StandardRoot.startInternal(StandardRoot.java:707)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		... 39 more
+05-Feb-2025 16:22:22.055 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Chef_en_Casa1.xml] has finished in [311] ms
+05-Feb-2025 16:22:22.057 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Gym_agenda.xml]
+05-Feb-2025 16:22:22.059 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/Gym_agenda] in deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Gym_agenda.xml] has been ignored
+05-Feb-2025 16:22:22.072 WARNING [main] org.apache.tomcat.util.digester.SetPropertiesRule.begin Match [Context] failed to set property [antiJARLocking] to [true]
+05-Feb-2025 16:22:22.076 SEVERE [main] org.apache.catalina.startup.HostConfig.deployDescriptor Error durante el despliegue del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Gym_agenda.xml]
+	java.lang.IllegalStateException: Error starting child
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:602)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:571)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:603)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:680)
+		at org.apache.catalina.startup.HostConfig$DeployDescriptor.run(HostConfig.java:1844)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+		at org.apache.catalina.startup.HostConfig.deployDescriptors(HostConfig.java:575)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:466)
+		at org.apache.catalina.startup.HostConfig.start(HostConfig.java:1584)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:312)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:114)
+		at org.apache.catalina.util.LifecycleBase.setStateInternal(LifecycleBase.java:402)
+		at org.apache.catalina.util.LifecycleBase.setState(LifecycleBase.java:345)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:776)
+		at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:721)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1203)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1193)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:749)
+		at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:211)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardService.startInternal(StandardService.java:415)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:878)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:735)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:345)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+	Caused by: org.apache.catalina.LifecycleException: Failed to start component [org.apache.catalina.webresources.StandardRoot@78a773fd]
+		at org.apache.catalina.util.LifecycleBase.handleSubClassException(LifecycleBase.java:419)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:186)
+		at org.apache.catalina.core.StandardContext.resourcesStart(StandardContext.java:4120)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4242)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:599)
+		... 35 more
+	Caused by: java.lang.IllegalArgumentException: The main resource set specified [C:\Users\kevin\Documents\NetBeansProjects\Gym_Database\build\web] is not a directory or war file, or is not readable (it does not exist or permissions to access it are missing)
+		at org.apache.catalina.webresources.StandardRoot.createMainResourceSet(StandardRoot.java:749)
+		at org.apache.catalina.webresources.StandardRoot.startInternal(StandardRoot.java:707)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		... 39 more
+05-Feb-2025 16:22:22.209 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\Gym_agenda.xml] has finished in [152] ms
+05-Feb-2025 16:22:22.210 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml]
+05-Feb-2025 16:22:22.212 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/webAgenda] in deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml] has been ignored
+05-Feb-2025 16:22:22.220 WARNING [main] org.apache.tomcat.util.digester.SetPropertiesRule.begin Match [Context] failed to set property [antiJARLocking] to [true]
+05-Feb-2025 16:22:25.434 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/regression/SyntaxRegressionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.440 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/AuthenticationTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.442 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/CallableStatementTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.444 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/CharsetTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.446 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/ConnectionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.447 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/DataSourceTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.449 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/DateTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.451 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/DateTimeTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.452 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/EscapeProcessingTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.455 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/MetadataTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.457 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/MiniAdminTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.606 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/MultiHostConnectionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.607 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/NumbersTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.610 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/QueryAttributesTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.611 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/ReadOnlyCallableStatementTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.614 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/ResultSetTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.615 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/SaslPrepTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.618 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/SecureConnectionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.620 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/SequentialIdLeaseTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.622 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/ServerControllerTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.623 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/SimpleTransformer.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.625 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/SplitDBdotNameTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.658 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/StatementsTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.660 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/TestLifecycleInterceptor.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.663 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/TransactionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.664 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/TraversalTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.666 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/UpdatabilityTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.669 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/UtilsTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.670 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/XATest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.677 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.679 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/internal]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.681 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/AsyncQueryTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.684 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/BaseCollectionTestCase.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.711 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/BaseTableTestCase.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.713 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/BindTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.715 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/CollectionAddTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.717 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/CollectionFindTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.719 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/CollectionModifyTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.722 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/CollectionRemoveTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.724 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/CollectionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.726 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/CompressionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.728 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/DevApiBaseTestCase.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.731 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/Ipv6SupportTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.731 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/MetadataTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.778 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/package-info.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.779 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/ResultTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.781 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/RowLockingTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.784 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/SchemaTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.785 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/SecureSessionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.788 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/SessionFailoverTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.791 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/SessionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.793 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/TableDeleteTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.796 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/TableInsertTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.798 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/TableSelectTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.800 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/TableTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.836 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/TableUpdateTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.838 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/TransactionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.844 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/internal/InternalXBaseTestCase.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.846 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/internal/MysqlxSessionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.848 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/internal/package-info.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.850 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/internal/XProtocolAsyncTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.851 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/internal/XProtocolAuthTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:25.853 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/internal/XProtocolTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:26.104 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:26.120 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:26.120 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:26.120 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:26.253 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+05-Feb-2025 16:22:26.336 WARNING [main] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:26.342 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml] has finished in [4.132] ms
+05-Feb-2025 16:22:26.343 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\docs] de la aplicación web
+05-Feb-2025 16:22:26.407 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\docs] has finished in [64] ms
+05-Feb-2025 16:22:26.407 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\examples] de la aplicación web
+05-Feb-2025 16:22:27.044 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\examples] has finished in [636] ms
+05-Feb-2025 16:22:27.044 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\host-manager] de la aplicación web
+05-Feb-2025 16:22:27.124 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\host-manager] has finished in [80] ms
+05-Feb-2025 16:22:27.124 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\manager] de la aplicación web
+05-Feb-2025 16:22:27.199 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\manager] has finished in [75] ms
+05-Feb-2025 16:22:27.199 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\ROOT] de la aplicación web
+05-Feb-2025 16:22:27.248 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\webapps\ROOT] has finished in [48] ms
+05-Feb-2025 16:22:27.261 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+05-Feb-2025 16:22:27.304 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [5787] milliseconds
+05-Feb-2025 16:22:33.126 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/regression/SyntaxRegressionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.130 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/AuthenticationTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.134 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/CallableStatementTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.136 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/CharsetTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.137 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/ConnectionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.139 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/DataSourceTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.140 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/DateTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.142 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/DateTimeTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.144 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/EscapeProcessingTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.146 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/MetadataTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.147 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/MiniAdminTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.206 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/MultiHostConnectionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.208 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/NumbersTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.211 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/QueryAttributesTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.213 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/ReadOnlyCallableStatementTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.215 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/ResultSetTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.217 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/SaslPrepTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.219 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/SecureConnectionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.221 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/SequentialIdLeaseTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.223 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/ServerControllerTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.225 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/SimpleTransformer.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.257 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/SplitDBdotNameTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.259 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/StatementsTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.260 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/TestLifecycleInterceptor.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.262 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/TransactionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.264 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/TraversalTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.267 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/UpdatabilityTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.268 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/UtilsTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.270 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/simple/XATest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.275 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.277 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/internal]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.279 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/AsyncQueryTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.308 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/BaseCollectionTestCase.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.310 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/BaseTableTestCase.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.312 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/BindTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.315 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/CollectionAddTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.316 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/CollectionFindTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.318 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/CollectionModifyTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.320 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/CollectionRemoveTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.322 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/CollectionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.324 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/CompressionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.326 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/DevApiBaseTestCase.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.365 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/Ipv6SupportTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.367 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/MetadataTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.368 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/package-info.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.371 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/ResultTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.372 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/RowLockingTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.374 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/SchemaTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.377 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/SecureSessionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.378 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/SessionFailoverTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.379 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/SessionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.379 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/TableDeleteTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.379 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/TableInsertTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.417 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/TableSelectTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.420 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/TableTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.423 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/TableUpdateTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.425 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/devapi/TransactionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.431 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/internal/InternalXBaseTestCase.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.434 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/internal/MysqlxSessionTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.436 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/internal/package-info.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.438 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/internal/XProtocolAsyncTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.439 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/internal/XProtocolAuthTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.440 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/src/test/java/testsuite/x/internal/XProtocolTest.java]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.612 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.614 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.618 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.620 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:33.646 INFO [http-nio-8080-exec-6] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+05-Feb-2025 16:22:33.650 WARNING [http-nio-8080-exec-6] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:34.359 WARNING [http-nio-8080-exec-8] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:22:34.368 WARNING [http-nio-8080-exec-8] org.apache.catalina.webresources.Cache.getResource Imposible adicionar recursos a [/WEB-INF/classes/]  de la cache para la applicación web [/webAgenda]  porque no hay suficiente espacio libre luego de eliminar los datos expirados de la caché - considere incrementar el tamaño máximo de la chaché
+05-Feb-2025 16:25:08.815 INFO [http-nio-8080-exec-20] org.apache.catalina.startup.HostConfig.undeploy Repliegue (undeploy) de la aplicación web que tiene como trayectoria de contexto [/webAgenda]
+05-Feb-2025 16:27:10.264 INFO [http-nio-8080-exec-13] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml]
+05-Feb-2025 16:27:10.266 WARNING [http-nio-8080-exec-13] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/webAgenda] in deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml] has been ignored
+05-Feb-2025 16:27:10.273 WARNING [http-nio-8080-exec-13] org.apache.tomcat.util.digester.SetPropertiesRule.begin Match [Context] failed to set property [antiJARLocking] to [true]
+05-Feb-2025 16:27:11.057 INFO [http-nio-8080-exec-13] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+05-Feb-2025 16:27:11.063 INFO [http-nio-8080-exec-13] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml] has finished in [798] ms
+05-Feb-2025 16:27:11.069 INFO [http-nio-8080-exec-21] org.apache.catalina.util.LifecycleBase.start The start() method was called on component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/webAgenda]] after start() had already been called. The second call will be ignored.
+05-Feb-2025 16:27:41.913 INFO [http-nio-8080-exec-16] org.apache.catalina.core.StandardContext.reload Ha comenzado la recarga de Contexto [/webAgenda]
+05-Feb-2025 16:27:41.916 WARNING [http-nio-8080-exec-16] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc La aplicación web [webAgenda] registró el conductor JDBC [com.mysql.cj.jdbc.Driver] pero falló al anular el registro mientras la aplicación web estaba parada. Para prevenir un fallo de memoria, se ha anulado el registro del conductor JDBC por la fuerza.
+05-Feb-2025 16:27:41.919 WARNING [http-nio-8080-exec-16] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [webAgenda] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/jdk.internal.misc.Unsafe.park(Native Method)
+ java.base/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
+ java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1847)
+ java.base/java.lang.ref.ReferenceQueue.await(ReferenceQueue.java:71)
+ java.base/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:143)
+ java.base/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:218)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:84)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+ java.base/java.lang.Thread.run(Thread.java:1583)
+05-Feb-2025 16:27:42.683 INFO [http-nio-8080-exec-16] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+05-Feb-2025 16:27:42.687 INFO [http-nio-8080-exec-16] org.apache.catalina.core.StandardContext.reload Se ha completado la recarga de este Contexto
+05-Feb-2025 16:27:46.901 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Acceso ilegal: esta instancia de aplicación web ya ha sido parada.  Could not load [].  La eventual traza de pila que sigue ha sido motivada por un error lanzado con motivos de depuración así como para intentar terminar el hilo que motivó el acceso ilegal y no tiene impacto funcional.
+	java.lang.IllegalStateException: Acceso ilegal: esta instancia de aplicación web ya ha sido parada.  Could not load [].  La eventual traza de pila que sigue ha sido motivada por un error lanzado con motivos de depuración así como para intentar terminar el hilo que motivó el acceso ilegal y no tiene impacto funcional.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1328)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:960)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:116)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:83)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1583)
+05-Feb-2025 16:27:47.838 INFO [http-nio-8080-exec-28] org.apache.catalina.startup.HostConfig.undeploy Repliegue (undeploy) de la aplicación web que tiene como trayectoria de contexto [/webAgenda]
+05-Feb-2025 16:27:47.860 INFO [http-nio-8080-exec-24] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml]
+05-Feb-2025 16:27:47.861 WARNING [http-nio-8080-exec-24] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/webAgenda] in deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml] has been ignored
+05-Feb-2025 16:27:47.861 WARNING [http-nio-8080-exec-24] org.apache.tomcat.util.digester.SetPropertiesRule.begin Match [Context] failed to set property [antiJARLocking] to [true]
+05-Feb-2025 16:27:48.511 INFO [http-nio-8080-exec-24] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+05-Feb-2025 16:27:48.517 INFO [http-nio-8080-exec-24] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml] has finished in [656] ms
+05-Feb-2025 16:27:48.521 INFO [http-nio-8080-exec-23] org.apache.catalina.util.LifecycleBase.start The start() method was called on component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/webAgenda]] after start() had already been called. The second call will be ignored.
+05-Feb-2025 17:18:46.167 WARNING [http-nio-8080-exec-34] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc La aplicación web [webAgenda] registró el conductor JDBC [com.mysql.cj.jdbc.Driver] pero falló al anular el registro mientras la aplicación web estaba parada. Para prevenir un fallo de memoria, se ha anulado el registro del conductor JDBC por la fuerza.
+05-Feb-2025 17:18:46.174 WARNING [http-nio-8080-exec-34] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [webAgenda] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/jdk.internal.misc.Unsafe.park(Native Method)
+ java.base/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
+ java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1847)
+ java.base/java.lang.ref.ReferenceQueue.await(ReferenceQueue.java:71)
+ java.base/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:143)
+ java.base/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:218)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:84)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+ java.base/java.lang.Thread.run(Thread.java:1583)
+05-Feb-2025 17:18:46.712 INFO [http-nio-8080-exec-34] org.apache.catalina.startup.HostConfig.undeploy Repliegue (undeploy) de la aplicación web que tiene como trayectoria de contexto [/webAgenda]
+05-Feb-2025 17:18:46.763 INFO [http-nio-8080-exec-32] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml]
+05-Feb-2025 17:18:46.783 WARNING [http-nio-8080-exec-32] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/webAgenda] in deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml] has been ignored
+05-Feb-2025 17:18:46.806 WARNING [http-nio-8080-exec-32] org.apache.tomcat.util.digester.SetPropertiesRule.begin Match [Context] failed to set property [antiJARLocking] to [true]
+05-Feb-2025 17:18:46.890 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Acceso ilegal: esta instancia de aplicación web ya ha sido parada.  Could not load [].  La eventual traza de pila que sigue ha sido motivada por un error lanzado con motivos de depuración así como para intentar terminar el hilo que motivó el acceso ilegal y no tiene impacto funcional.
+	java.lang.IllegalStateException: Acceso ilegal: esta instancia de aplicación web ya ha sido parada.  Could not load [].  La eventual traza de pila que sigue ha sido motivada por un error lanzado con motivos de depuración así como para intentar terminar el hilo que motivó el acceso ilegal y no tiene impacto funcional.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1328)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:960)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:116)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:83)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1583)
+05-Feb-2025 17:18:46.893 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Acceso ilegal: esta instancia de aplicación web ya ha sido parada.  Could not load [].  La eventual traza de pila que sigue ha sido motivada por un error lanzado con motivos de depuración así como para intentar terminar el hilo que motivó el acceso ilegal y no tiene impacto funcional.
+	java.lang.IllegalStateException: Acceso ilegal: esta instancia de aplicación web ya ha sido parada.  Could not load [].  La eventual traza de pila que sigue ha sido motivada por un error lanzado con motivos de depuración así como para intentar terminar el hilo que motivó el acceso ilegal y no tiene impacto funcional.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1328)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:960)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:116)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:83)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1583)
+05-Feb-2025 17:18:47.953 INFO [http-nio-8080-exec-32] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+05-Feb-2025 17:18:47.975 INFO [http-nio-8080-exec-32] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\kevin\Documents\archivos universidad\apache-tomcat-9.0.89\conf\Catalina\localhost\webAgenda.xml] has finished in [1.206] ms
+05-Feb-2025 17:18:47.980 INFO [http-nio-8080-exec-30] org.apache.catalina.util.LifecycleBase.start The start() method was called on component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/webAgenda]] after start() had already been called. The second call will be ignored.

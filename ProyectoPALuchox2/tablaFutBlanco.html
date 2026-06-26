@@ -1,0 +1,184 @@
+<html>
+    <head>
+        <script src="funcionesP.js"></script>
+        <style>
+        .btn-enviar {
+            background-color: #4CAF50; /* Color de fondo */
+            border: none; /* Sin bordes */
+            color: white; /* Color del texto */
+            padding: 15px 32px; /* Espaciado alrededor del texto */
+            text-align: center; /* Texto centrado */
+            text-decoration: none; /* Sin subrayado */
+            display: inline-block;
+            font-size: 16px; /* Tamaño del texto */
+            margin: 4px 2px;
+            cursor: pointer; /* Cambia el cursor al pasar el ratón */
+            border-radius: 12px; /* Bordes redondeados */
+            transition: background-color 0.3s ease; /* Transición suave al cambiar el color de fondo */
+        }
+
+        .btn-enviar:hover {
+            background-color: #042906; /* Color de fondo al pasar el ratón por encima */
+        }
+    </style>
+        <title>
+            Hola Mundo 1
+        </title>
+    </head>
+    <body>
+        <h1> <center> Hola Mundo 1</center> </h1>
+		<form id="frmTest" method="get" action="tablaFutFinal.html">
+		<div style="display: flex; justify-content: center;">
+        <table border="3">
+            <tr>
+                <td colspan="18"> 
+                    <h1> <center> Ingrese el nombre y precio de los jugadores </center> </h1>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align:center; background-color: #FFFFFF;">
+                    <font color="blue">
+                    <h3>Nombre
+				<br> 
+					<input type="text" id="jugador1" name="jugador1" placeholder="Ingrese el nombre" size="11"> </h3>
+                </td>
+                <td>
+                    <img src= "messi.webp" width="180" height="180">
+                </td>
+				<td style="text-align:center; background-color: #FFFFFF;">
+                    <font color="blue">
+                    <h3> Valor del jugador <input type="text" id="valor1" name="valor1" placeholder="Ingrese el valor" size="11"> </h3>
+				<br> 
+                </td>
+                <td style="text-align:center; background-color: #FFFFFF;">
+                    <font color="blue">
+                    <h3>Nombre
+				<br> 
+					<input type="text" id="jugador2" name="jugador2" placeholder="Ingrese el nombre" size="11"> </h3>
+                </td>
+                <td>
+                    <img src= "siii.jpg" width="180" height="180">
+                </td>
+                <td style="text-align:center; background-color: #FFFFFF;">
+                    <font color="blue">
+                    <h3> Valor del jugador <input type="text" id="valor2" name="valor2" placeholder="Ingrese el valor" size="11"> </h3>
+                </td>
+                <td style="text-align:center; background-color: #FFFFFF;">
+                    <font color="blue">
+                    <h3>Nombre
+				<br> 
+					<input type="text" id="jugador3" name="jugador3" placeholder="Ingrese el nombre" size="11"> </h3>
+                </td>
+                <td>
+                    <img src= "james.webp" width="180" height="180">
+                </td>
+                <td style="text-align:center; background-color: #FFFFFF;">
+                    <font color="blue">
+					<h3> Valor del jugador <input type="text" id="valor3" name="valor3" placeholder="Ingrese el valor" size="11"> </h3>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align:center; background-color: #FFFFFF;">
+                    <font color="blue">
+                    <h3>Nombre
+				<br> 
+					<input type="text" id="jugador4" name="jugador4" placeholder="Ingrese el nombre" size="11"> </h3>
+                </td>
+                <td>
+                    <img src= "ney.webp" width="180" height="180">
+                </td>
+                <td style="text-align:center; background-color: #FFFFFF;">
+                    <font color="blue">
+                    <h3> Valor del jugador <input type="text" id="valor4" name="valor4" placeholder="Ingrese el valor" size="11"> </h3>
+                </td>
+                <td style="text-align:center; background-color: #FFFFFF;">
+                    <font color="blue">
+                    <h3>Nombre
+				<br> 
+					<input type="text" id="jugador5" name="jugador5" placeholder="Ingrese el nombre" size="11"> </h3>
+                </td>
+                <td>
+                    <img src= "soteldo.webp" width="180" height="180">
+                </td>
+                <td style="text-align:center; background-color: #FFFFFF;">
+                    <font color="blue">
+                    <h3> Valor del jugador <input type="text" id="valor5" name="valor5" placeholder="Ingrese el valor" size="11"> </h3>
+				</td>
+                <td style="text-align:center; background-color: #FFFFFF;">
+                    <font color="blue">
+                    <h3>Nombre
+				<br> 
+					<input type="text" id="jugador6" name="jugador6" placeholder="Ingrese el nombre" size="11"> </h3>
+                </td>
+                <td>
+                    <img src= "mbappe.jpg" width="180" height="180">
+                </td>
+				<td style="text-align:center; background-color: #FFFFFF;">
+                    <font color="blue">
+                    <h3> Valor del jugador <input type="text" id="valor6" name="valor6" placeholder="Ingrese el valor" size="11"> </h3>
+				<br> 
+                </td>
+            </tr>
+            <tr>
+                <td colspan="12">
+                    <input type="submit" class="btn-enviar" value="Enviar formulario" onclick="validar()">
+					
+                </td>
+            </tr>
+        </table>
+		</div>
+    </form>
+<br>
+        <br>
+        <h2 class="titulo"> ¿Qué es HTML? </h2>
+        <ul>
+            <li>
+                <h3 class="concepto"> HTML, siglas en inglés de HyperText Markup Language (Lenguaje de Marcado de HiperTexto), 
+				es un lenguaje de programación empleado en la elaboración de páginas web. Sirve como estándar de referencia para la codificación y 
+				estructuración de las mismas, a través de un código del mismo nombre (html). <br> </h3>
+            </li>
+            <li>
+                <h3 class="concepto"> El HTML opera en base a marcadores escritos (que aparecen entre comillas angulares: ''), 
+				a partir de las cuales se cifra la apariencia y orden interno de una página web, así como los scripts o rutinas que operan dentro de ellas. 
+				Este código fuente hace de ADN de la página Web, diciéndole al navegador de dónde obtener los recursos para su representación y en qué orden, 
+				secuencia y modo establecerlos. <br> </h3>
+            </li>
+            <li>
+                <h3 class="concepto"> El HTML ha atravesado diversas versiones y modificaciones, avanzando hacia un modelo de 
+				funcionamiento más eficiente y veloz. La versión más reciente es HTML 5.0. Es importante mencionar que HTML no es un lenguaje de programación;
+				es un lenguaje de marcado que define la estructura del contenido. </h3>
+            </li> 
+        </ul>
+        <br>
+        <br>
+        <h2 class="titulo"> ¿Qué es CSS? </h2>
+        <ul>
+            <li>
+                <h3 class="concepto"> CSS, siglas en inglés de Cascading Style Sheets (Hojas de Estilo en Cascada), es un 
+				lenguaje de hojas de estilo utilizado para describir la presentación de un documento escrito en HTML o XML. CSS permite controlar con 
+				precisión cómo se ven los elementos HTML en el navegador. Esto incluye colores, fuentes, márgenes, altura, ancho, fondos, alineaciones 
+				de texto, listas, tablas, y otros aspectos del diseño. El CSS es un lenguaje basado en reglas, donde cada regla o conjunto de reglas define 
+				el estilo de un elemento HTML </h3>
+            </li>
+				<h3 class="concepto"> <li> Es importante mencionar que CSS no es un lenguaje de programación; es un lenguaje 
+				de estilo que define la presentación de tu contenido </h3>
+			</li>
+			<br>
+			<br>
+		<h2 class="titulo"> ¿Qué es JavaScript? </h2>
+			<li>
+				<h3 class="concepto">  JavaScript es un lenguaje de programación que permite implementar funciones complejas 
+				en páginas web. Cada vez que una página web hace algo más que mostrar información estática, como mostrar actualizaciones de contenido 
+				oportunas, mapas interactivos, animaciones de gráficos 2D/3D, etc, probablemente JavaScript está involucrado. Es un lenguaje que permite 
+				la creación de contenido de actualización dinámica, controlar multimedia, animar imágenes y prácticamente todo lo demás. JavaScript es la 
+				tercera capa del pastel de las tecnologías web estándar, dos de las cuales (HTML y CSS) se utilizan para estructurar y dar estilo a nuestro 
+				contenido web. </h3>
+			</li>
+		</ul>
+	<br>
+	<br>
+		<h3> <a class="sin-estilo" href="tablaFutDatos.html" > Siguiente página </a> </h3>
+
+    </body>
+
+</html>

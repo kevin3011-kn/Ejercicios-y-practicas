@@ -1,0 +1,31 @@
+package pck.scraping;
+
+import org.jsoup.Jsoup;
+import org.jsoup.nodes.Document;
+import org.jsoup.nodes.Element;
+import org.jsoup.select.Elements;
+
+public class ScrapingWeb {
+	/**
+	 * Metodo que obtine el codigo HTML de la pagina web
+	 * @param url de la pagina
+	 * @return codigo html
+	 */
+	public static Document getHTML(String url){
+		Document html = null;
+		try {
+			//se obtiene el codigo HTML de una pagina web
+			html = Jsoup.connect(url).get();
+		} catch (Exception e) {
+			System.out.println("Error al obtener el codigo HTML");
+		}
+		return html;
+	}
+	/**
+	 * Metodo para Scrapiar pagina del DiarioADN 
+	 */
+
+	public static void main(String[] args) {
+		System.out.println( ScrapingWeb.getHTML("https://www.falabella.com.co/falabella-co?kid=se0000002fc&gclid=CjwKCAjw-7OlBhB8EiwAnoOEk_4bKY89PpZzvgZyONTfE3ieR9ox05fyHOoahEoT9aMirwbR4DitdBoC_FkQAvD_BwE"));
+	}
+}

@@ -1,0 +1,269 @@
+package juego_simon;
+
+
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import javax.swing.JOptionPane;
+import javax.swing.JPanel;
+import javax.swing.JButton;
+import java.awt.Font;
+import java.awt.Color;
+import java.awt.event.ActionListener;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Random;
+import java.awt.event.ActionEvent;
+import java.awt.Toolkit;
+
+@SuppressWarnings("serial")
+public class gui extends JFrame implements ActionListener {
+
+	JFrame frmSimonDice;
+	
+    private JPanel contentPane;
+    private JButton btnRojo;
+    private JButton btnVerde;
+    private JButton btnAzul;
+    private JButton btnAmarillo;
+    private JButton btnIniciar;
+    
+    private SimonDiceGame game;
+
+	/**
+
+	/**
+	 * Create the application.
+	 */
+	public gui() {
+		initialize();
+		
+	}
+
+	/**
+	 * Initialize the contents of the frame.
+	 */
+	private void initialize() {
+		frmSimonDice = new JFrame();
+		frmSimonDice.setIconImage(Toolkit.getDefaultToolkit().getImage(gui.class.getResource("/imagenes/icono.png")));
+		frmSimonDice.getContentPane().setBackground(new Color(102, 205, 170));
+		frmSimonDice.getContentPane().setForeground(new Color(32, 178, 170));
+		frmSimonDice.setTitle("SIMON DICE");
+		frmSimonDice.setBounds(100, 100, 450, 300);
+		frmSimonDice.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+		frmSimonDice.getContentPane().setLayout(null);
+		
+		JButton btnverde = new JButton("");
+		btnverde.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				verificarColorSeleccionado(Color.green);
+			}
+		});
+		btnverde.setBackground(new Color(0, 128, 0));
+		btnverde.setForeground(new Color(0, 100, 0));
+		btnverde.setBounds(103, 63, 99, 50);
+		frmSimonDice.getContentPane().add(btnverde);
+		
+		JButton btnrojo = new JButton("");
+		btnrojo.setBackground(new Color(255, 0, 0));
+		btnrojo.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				verificarColorSeleccionado(Color.RED);
+			}
+		});
+		btnrojo.setForeground(new Color(255, 0, 0));
+		btnrojo.setBounds(212, 63, 99, 50);
+		frmSimonDice.getContentPane().add(btnrojo);
+		
+		JButton btnazul = new JButton("");
+		btnazul.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				verificarColorSeleccionado(Color.blue);
+			}
+		});
+		btnazul.setBackground(new Color(0, 0, 128));
+		btnazul.setForeground(new Color(0, 0, 128));
+		btnazul.setBounds(212, 126, 99, 50);
+		frmSimonDice.getContentPane().add(btnazul);
+		
+		JButton btnamarillo = new JButton("");
+		btnamarillo.setBackground(new Color(255, 215, 0));
+		btnamarillo.setForeground(new Color(255, 215, 0));
+		btnamarillo.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				verificarColorSeleccionado(Color.yellow);
+			}
+		});
+		btnamarillo.setBounds(103, 126, 99, 50);
+		frmSimonDice.getContentPane().add(btnamarillo);
+		
+		JButton btnsalir = new JButton("Salir");
+		btnsalir.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				System.exit(0);			}
+		});
+		btnsalir.setBounds(23, 227, 89, 23);
+		frmSimonDice.getContentPane().add(btnsalir);
+		
+		JButton btniniciar = new JButton("INICIAR");
+		btniniciar.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				
+				iniciarJuego();
+				
+			}
+		});
+		btniniciar.setBounds(165, 227, 89, 23);
+		frmSimonDice.getContentPane().add(btniniciar);
+		
+		
+		JLabel lblNewLabel = new JLabel("Bienvenido al juego de simon dice");
+		lblNewLabel.setFont(new Font("Times New Roman", Font.BOLD, 14));
+		lblNewLabel.setBounds(103, 10, 246, 14);
+		frmSimonDice.getContentPane().add(lblNewLabel);
+		
+		JButton guardar = new JButton("Guardar");
+		guardar.setBounds(309, 224, 89, 23);
+		frmSimonDice.getContentPane().add(guardar);
+		
+		JLabel lblNewLabel_1 = new JLabel("¡¡RECUERDA!!");
+		lblNewLabel_1.setForeground(Color.RED);
+		lblNewLabel_1.setFont(new Font("Tahoma", Font.PLAIN, 13));
+		lblNewLabel_1.setBounds(23, 35, 99, 14);
+		frmSimonDice.getContentPane().add(lblNewLabel_1);
+		
+		JLabel lbletiqueta = new JLabel("Marcador : 0       Record : 0");
+		lbletiqueta.setFont(new Font("Tahoma", Font.BOLD, 12));
+		lbletiqueta.setBounds(217, 35, 207, 14);
+		frmSimonDice.getContentPane().add(lbletiqueta);
+		
+	    game = new SimonDiceGame();
+        desactivarBotones();
+	}
+	
+		
+	 private void iniciarJuego() {
+	        activarBotones();
+	        game.iniciarSecuencia();
+	    }
+
+	    private void verificarColorSeleccionado(Color colorSeleccionado) {
+	        if (game.isJuegoEnProgreso()) {
+	            boolean colorCorrecto = game.verificarColor(colorSeleccionado);
+
+	            if (!colorCorrecto) {
+	                desactivarBotones();
+	                JOptionPane.showMessageDialog(this, "¡Has perdido! Reiniciando el juego...");
+	                game.reiniciarJuego();
+	            } else if (game.isSecuenciaCompletada()) {
+	                desactivarBotones();
+	                JOptionPane.showMessageDialog(this, "¡Secuencia completada! Generando siguiente color...");
+	                game.generarSiguienteColor();
+	                activarBotones();
+	            }
+	        }
+	    }
+
+	    private void desactivarBotones() {
+	        btnRojo.setEnabled(false);
+	        btnVerde.setEnabled(false);
+	        btnAzul.setEnabled(false);
+	        btnAmarillo.setEnabled(false);
+	    }
+
+	    private void activarBotones() {
+	        btnRojo.setEnabled(true);
+	        btnVerde.setEnabled(true);
+	        btnAzul.setEnabled(true);
+	        btnAmarillo.setEnabled(true);
+	    }
+
+		@Override
+		public void actionPerformed(ActionEvent e) {
+			// TODO Auto-generated method stub
+			
+		}
+
+	 
+	}
+
+	class SimonDiceGame<secuencia> {
+
+	    private List<Color> secuencia;
+	    private int indexActual;
+	    private boolean juegoEnProgreso;
+
+	    public SimonDiceGame() {
+	        secuencia = new ArrayList<>();
+	        indexActual = 0;
+	        juegoEnProgreso = false;
+	    }
+
+	    public void iniciarSecuencia() {
+	        secuencia.clear();
+	        indexActual = 0;
+	        juegoEnProgreso = true;
+	        generarSiguienteColor();
+	    }
+
+	    public void generarSiguienteColor() {
+	        Random random = new Random();
+	        int colorIndex = random.nextInt(4); // Genera un número aleatorio entre 0 y 3
+	        Color color;
+
+	        switch (colorIndex) {
+	            case 0:
+	                color = Color.RED;
+	                break;
+	            case 1:
+	                color = Color.GREEN;
+	                break;
+	            case 2:
+	                color = Color.BLUE;
+	                break;
+	            case 3:
+	                color = Color.YELLOW;
+	                break;
+	            default:
+	                color = Color.RED;
+	                break;
+	        }
+
+	        secuencia.add(color);
+	        mostrarSecuencia();
+	    }
+
+	    public boolean verificarColor(Color colorSeleccionado) {
+	        Color colorEsperado = secuencia.get(indexActual);
+
+	        if (colorSeleccionado.equals(colorEsperado)) {
+	            indexActual++;
+
+	            if (indexActual == secuencia.size()) {
+	                juegoEnProgreso = false;
+	                return true;
+	            }
+	        }
+
+	        return false;
+	    }
+
+	    public void reiniciarJuego() {
+	        juegoEnProgreso = false;
+	        secuencia.clear();
+	        indexActual = 0;
+	    }
+
+	    public boolean isJuegoEnProgreso() {
+	        return juegoEnProgreso;
+	    }
+
+	    public boolean isSecuenciaCompletada() {
+	        return indexActual == secuencia.size();
+	    }
+
+	    private void mostrarSecuencia() {
+	        // Aquí puedes agregar lógica para mostrar la secuencia al jugador (por ejemplo, iluminar los botones correspondientes)
+	    }
+	}

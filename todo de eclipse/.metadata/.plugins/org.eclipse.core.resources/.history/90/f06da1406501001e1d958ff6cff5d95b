@@ -1,0 +1,15 @@
+package juego_simon;
+
+public class principal {
+	
+	String arreglo[] = new String[200];
+	int marcador;
+	int mayor;
+	int contador;
+	int contadorA;
+	boolean juegoI;
+	String colores[] = {"Azul","Amarillo","verde","rojo"};
+	
+	
+	
+}

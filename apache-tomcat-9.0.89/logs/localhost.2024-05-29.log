@@ -1,0 +1,351 @@
+29-May-2024 01:17:20.707 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+29-May-2024 01:17:20.710 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+29-May-2024 01:17:20.769 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@e344ad3')
+29-May-2024 01:32:17.714 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+29-May-2024 01:32:17.715 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+29-May-2024 15:53:55.856 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+29-May-2024 15:53:55.861 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+29-May-2024 15:53:55.885 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@2dd0f797')
+29-May-2024 16:35:07.234 SEVERE [http-nio-8080-exec-38] org.apache.catalina.core.StandardWrapperValve.invoke El Servlet.service() para el servlet [jsp] en el contexto con ruta [/webAgenda] lanzó la excepción [Ha sucedido una excepción al procesar la página JSP [/index.jsp] en línea [26]
+
+23:             <tr>
+24:                 <th>codigo</th><th>nombre</th><th>apellido</th><th>correo</th><th>acciones</th>
+25:             </tr>
+26:                 <% while (contactos.next()){ %>
+27:                     <tr>
+28:                         <td><%= contactos.getString("con_id") %></td>
+29:                         <td><%= contactos.getString("con_nombre") %></td>
+
+
+Stacktrace:] con causa raíz
+	java.lang.NullPointerException: Cannot invoke "java.sql.ResultSet.next()" because "contactos" is null
+		at org.apache.jsp.index_jsp._jspService(index_jsp.java:145)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:466)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:379)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:327)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:199)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:144)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:168)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:144)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:168)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:660)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:346)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:388)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:928)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:1583)
+29-May-2024 20:02:41.858 SEVERE [http-nio-8080-exec-210] org.apache.catalina.core.StandardWrapperValve.invoke El Servlet.service() para el servlet [jsp] en el contexto con ruta [/Chef_en_Casa1] lanzó la excepción [Ha sucedido una excepción al procesar la página JSP [/pedidos.jsp] en línea [26]
+
+23:             <tr>
+24:                 <th>codigo</th><th>usuario</th><th>apellido</th><th>direccion</th><th>plato</th><th>precio</th>
+25:             </tr>
+26:                 <% while (contactos.next()){ %>
+27:                     <tr>
+28:                         <td><%= contactos.getString("id") %></td>
+29:                         <td><%= contactos.getString("usuario") %></td>
+
+
+Stacktrace:] con causa raíz
+	java.lang.NullPointerException: Cannot invoke "java.sql.ResultSet.next()" because "contactos" is null
+		at org.apache.jsp.pedidos_jsp._jspService(pedidos_jsp.java:143)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:466)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:379)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:327)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:199)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:144)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:168)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:144)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:168)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:660)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:346)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:388)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:928)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:1583)
+29-May-2024 20:04:06.927 SEVERE [http-nio-8080-exec-223] org.apache.catalina.core.StandardWrapperValve.invoke El Servlet.service() para el servlet [jsp] en el contexto con ruta [/Chef_en_Casa1] lanzó la excepción [Ha sucedido una excepción al procesar la página JSP [/pedidos.jsp] en línea [26]
+
+23:             <tr>
+24:                 <th>codigo</th><th>usuario</th><th>apellido</th><th>direccion</th><th>plato</th><th>precio</th>
+25:             </tr>
+26:                 <% while (pedidos.next()){ %>
+27:                     <tr>
+28:                         <td><%= pedidos.getString("id") %></td>
+29:                         <td><%= pedidos.getString("usuario") %></td>
+
+
+Stacktrace:] con causa raíz
+	java.lang.NullPointerException: Cannot invoke "java.sql.ResultSet.next()" because "pedidos" is null
+		at org.apache.jsp.pedidos_jsp._jspService(pedidos_jsp.java:143)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:466)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:379)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:327)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:199)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:144)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:168)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:144)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:168)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:660)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:346)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:388)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:928)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:1583)
+29-May-2024 20:19:42.435 SEVERE [http-nio-8080-exec-246] org.apache.catalina.core.StandardWrapperValve.invoke El Servlet.service() para el servlet [jsp] en el contexto con ruta [/Chef_en_Casa1] lanzó la excepción [Ha sucedido una excepción al procesar la página JSP [/pedidos.jsp] en línea [26]
+
+23:             <tr>
+24:                 <th>codigo</th><th>usuario</th><th>apellido</th><th>direccion</th><th>plato</th><th>precio</th>
+25:             </tr>
+26:                 <% while (contactos.next()){ %>
+27:                     <tr>
+28:                         <td><%= contactos.getString("id") %></td>
+29:                         <td><%= contactos.getString("usuario") %></td>
+
+
+Stacktrace:] con causa raíz
+	java.lang.NullPointerException: Cannot invoke "java.sql.ResultSet.next()" because "contactos" is null
+		at org.apache.jsp.pedidos_jsp._jspService(pedidos_jsp.java:143)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:466)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:379)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:327)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:199)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:144)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:168)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:144)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:168)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:660)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:346)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:388)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:928)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:1583)
+29-May-2024 20:32:12.570 SEVERE [http-nio-8080-exec-242] org.apache.catalina.core.StandardWrapperValve.invoke El Servlet.service() para el servlet [jsp] en el contexto con ruta [/Chef_en_Casa1] lanzó la excepción [No se puede compilar la clase para JSP: 
+
+Ha tenido lugar un error en la línea: [32] en el archivo jsp: [/pedidos.jsp]
+Syntax error, insert "Finally" to complete TryStatement
+29:                             
+30:                         </td>
+31:                     </tr>
+32:                 <% }%>
+33:                 <tr>
+34:                     <td colspan="5" class="links"><a href="insertar_Pedido.jsp">Agregar</a></td>
+35:             </tr>
+
+
+Ha tenido lugar un error en la línea: [160] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+Syntax error on token "catch", Identifier expected
+
+Ha tenido lugar un error en la línea: [162] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+out cannot be resolved to a variable
+
+Ha tenido lugar un error en la línea: [162] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+_jspx_out cannot be resolved to a variable
+
+Ha tenido lugar un error en la línea: [163] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+out cannot be resolved to a variable
+
+Ha tenido lugar un error en la línea: [163] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+out cannot be resolved
+
+Ha tenido lugar un error en la línea: [165] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+response cannot be resolved
+
+Ha tenido lugar un error en la línea: [166] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+out cannot be resolved
+
+Ha tenido lugar un error en la línea: [168] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+out cannot be resolved
+
+Ha tenido lugar un error en la línea: [171] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+_jspx_page_context cannot be resolved to a variable
+
+Ha tenido lugar un error en la línea: [171] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+_jspx_page_context cannot be resolved
+
+Ha tenido lugar un error en la línea: [174] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+Syntax error on token "finally", { expected
+
+Ha tenido lugar un error en la línea: [175] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+_jspx_page_context cannot be resolved to a variable
+
+Stacktrace:] con causa raíz
+	org.apache.jasper.JasperException: No se puede compilar la clase para JSP: 
+
+Ha tenido lugar un error en la línea: [32] en el archivo jsp: [/pedidos.jsp]
+Syntax error, insert "Finally" to complete TryStatement
+29:                             
+30:                         </td>
+31:                     </tr>
+32:                 <% }%>
+33:                 <tr>
+34:                     <td colspan="5" class="links"><a href="insertar_Pedido.jsp">Agregar</a></td>
+35:             </tr>
+
+
+Ha tenido lugar un error en la línea: [160] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+Syntax error on token "catch", Identifier expected
+
+Ha tenido lugar un error en la línea: [162] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+out cannot be resolved to a variable
+
+Ha tenido lugar un error en la línea: [162] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+_jspx_out cannot be resolved to a variable
+
+Ha tenido lugar un error en la línea: [163] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+out cannot be resolved to a variable
+
+Ha tenido lugar un error en la línea: [163] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+out cannot be resolved
+
+Ha tenido lugar un error en la línea: [165] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+response cannot be resolved
+
+Ha tenido lugar un error en la línea: [166] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+out cannot be resolved
+
+Ha tenido lugar un error en la línea: [168] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+out cannot be resolved
+
+Ha tenido lugar un error en la línea: [171] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+_jspx_page_context cannot be resolved to a variable
+
+Ha tenido lugar un error en la línea: [171] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+_jspx_page_context cannot be resolved
+
+Ha tenido lugar un error en la línea: [174] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+Syntax error on token "finally", { expected
+
+Ha tenido lugar un error en la línea: [175] en el fichero java generado: [C:\Users\KEVIN\Downloads\apache-tomcat-9.0.89\work\Catalina\localhost\Chef_en_Casa1\org\apache\jsp\pedidos_jsp.java]
+_jspx_page_context cannot be resolved to a variable
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:214)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:553)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:398)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:368)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:352)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:603)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:399)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:379)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:327)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:199)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:144)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:168)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:144)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:168)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:660)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:346)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:388)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:928)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:1583)
+29-May-2024 20:34:46.144 SEVERE [http-nio-8080-exec-252] org.apache.catalina.core.StandardWrapperValve.invoke El Servlet.service() para el servlet [jsp] en el contexto con ruta [/Chef_en_Casa1] lanzó la excepción [Ha sucedido una excepción al procesar la página JSP [/pedidos.jsp] en línea [26]
+
+23:             <tr>
+24:                 <th>codigo</th><th>usuario</th><th>apellido</th><th>direccion</th><th>plato</th><th>precio</th>
+25:             </tr>
+26:                 <% while (contactos.next()){ %>
+27:                     <tr>
+28:                         <td><%= contactos.getString("id") %></td>
+29:                         <td><%= contactos.getString("usuario") %></td>
+
+
+Stacktrace:] con causa raíz
+	java.lang.NullPointerException: Cannot invoke "java.sql.ResultSet.next()" because "contactos" is null
+		at org.apache.jsp.pedidos_jsp._jspService(pedidos_jsp.java:143)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:466)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:379)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:327)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:199)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:144)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:168)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:144)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:168)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:660)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:346)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:388)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:928)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:1583)

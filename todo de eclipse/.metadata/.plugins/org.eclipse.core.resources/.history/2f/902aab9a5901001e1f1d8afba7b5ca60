@@ -1,0 +1,123 @@
+package proyecto;
+
+import javax.swing.*;
+import java.awt.*;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+import java.util.Random;
+
+public class JuegoSimonDice extends JFrame {
+
+    private static final int GRID_SIZE = 2;
+    private static final int CELL_SIZE = 200;
+    private static final int DELAY = 1000; // Delay between sequence steps in milliseconds
+
+    private JPanel gridPanel;
+    private List<Integer> sequence;
+    private int sequenceIndex;
+    private boolean playerTurn;
+
+    public JuegoSimonDice() {
+        setTitle("Juego de Memoria Simon Dice");
+        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setResizable(false);
+
+        gridPanel = new JPanel(new GridLayout(GRID_SIZE, GRID_SIZE));
+        add(gridPanel, BorderLayout.CENTER);
+
+        JButton startButton = new JButton("Iniciar");
+        startButton.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                iniciarJuego();
+            }
+        });
+        add(startButton, BorderLayout.SOUTH);
+
+        pack();
+        setLocationRelativeTo(null);
+    }
+
+    private void iniciarJuego() {
+        sequence = new ArrayList<>();
+        sequenceIndex = 0;
+        playerTurn = false;
+
+        generarSecuencia();
+        mostrarSecuencia();
+    }
+
+    private void generarSecuencia() {
+        Random random = new Random();
+        for (int i = 0; i < 10; i++) { // Generar una secuencia de 10 pasos
+            int step = random.nextInt(GRID_SIZE * GRID_SIZE);
+            sequence.add(step);
+        }
+    }
+
+    private void mostrarSecuencia() {
+        Timer timer = new Timer(DELAY, new ActionListener() {
+            private int step = 0;
+
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                if (step < sequence.size()) {
+                    iluminarCelda(sequence.get(step));
+                    step++;
+                } else {
+                    ((Timer) e.getSource()).stop();
+                    playerTurn = true;
+                }
+            }
+        });
+
+        timer.setRepeats(true);
+        timer.start();
+    }
+
+    private void iluminarCelda(int cellIndex) {
+        Component[] components = gridPanel.getComponents();
+        JButton button = (JButton) components[cellIndex];
+        button.setBackground(Color.YELLOW);
+
+        Timer timer = new Timer(DELAY, new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                button.setBackground(null);
+                ((Timer) e.getSource()).stop();
+            }
+        });
+
+        timer.setRepeats(false);
+        timer.start();
+    }
+
+    private void verificarSecuencia(int cellIndex) {
+        if (playerTurn) {
+            if (cellIndex == sequence.get(sequenceIndex)) {
+                sequenceIndex++;
+                if (sequenceIndex == sequence.size()) {
+                    JOptionPane.showMessageDialog(this, "¡Secuencia correcta! Siguiente nivel.");
+                    generarSecuencia();
+                    sequenceIndex = 0;
+                    mostrarSecuencia();
+                }
+            } else {
+                JOptionPane.showMessageDialog(this, "¡Secuencia incorrecta! Fin del juego.");
+                iniciarJuego();
+            }
+        }
+    }
+
+    public static void main(String[] args) {
+        SwingUtilities.invokeLater(new Runnable() {
+            @Override
+            public void run() {
+                new JuegoSimonDice().setVisible(true);
+            }
+        });
+    }
+}

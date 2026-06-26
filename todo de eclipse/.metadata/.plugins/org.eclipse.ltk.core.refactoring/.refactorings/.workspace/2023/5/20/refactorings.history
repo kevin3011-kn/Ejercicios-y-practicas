@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename Java project &apos;AA-Seleccionando&apos; to &apos;Programa_Ejemplo_RadioButton&apos;&#x0D;&#x0A;- Original element: &apos;AA-Seleccionando&apos;&#x0D;&#x0A;- Renamed element: &apos;AA-Seleccionando&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename Java project &apos;AA-Seleccionando&apos;" flags="7" id="org.eclipse.jdt.ui.rename.java.project" input="=AA-Seleccionando" name="Programa_Ejemplo_RadioButton" references="true" stamp="1684029550849" version="1.0"/>
+</session>

@@ -1,0 +1,41 @@
+body {
+    text-align: center;
+}
+
+a.sin-estilo {
+    display: block;
+    text-align: left;
+}
+
+.titulo {
+    color: blue;
+	
+}
+
+.concepto {
+    color: black;
+	text-align: justify;
+}
+
+table {
+    border: 3px solid black;
+    width: 100%;
+    margin: auto;
+}
+
+td:nth-child(1n+1){
+    text-align: center;
+}
+
+input[type="text"] {
+    width: 100px;
+}
+
+img {
+    width: 190px;
+    height: 190px;
+}
+
+h3 {
+    color: blue;
+}

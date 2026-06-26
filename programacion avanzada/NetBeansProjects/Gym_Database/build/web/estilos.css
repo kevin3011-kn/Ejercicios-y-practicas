@@ -1,0 +1,35 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 27/03/2024, 2:38:37 p. m.
+    Author     : KEVIN
+*/
+
+body{
+    margin: 0;
+    padding: 0;
+    background: url(fondo1.jpg);
+    background-size: cover;
+    background-position: center;
+    font-family: sans-serif;
+}
+
+.contenedor{
+    text-align: center;
+   
+}
+
+.contenedor h1{
+  color: #F50d10;
+   
+}
+
+.contenedor h3{
+    color: #F50d10;
+   
+}
+
+
+

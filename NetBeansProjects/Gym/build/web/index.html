@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head >
+        <link rel="stylesheet" type="text/css" href="estilos.css">
+        <title></title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    
+    <body >
+        
+        <div class="contenedor">
+        <h1 >Bienvenidos a GYM-MASTER  </h1>
+        
+        <p > <b>"Somos un gimnasio que piensa en tu rutina y en tiempo"</b></P>
+        
+        <h3> Rutina: </h3><!-- titulo secundario  -->
+        
+        <form action="ServletLlegada" method="get"><!-- Se crea el formulario -->
+             
+            <div><b>Ingresa tu nombre:</b> <input type="text" name="nombre" id="nombre"></div>
+            <br>
+            <div><b>Ingresa tu edad: </b>  <input type="text" name="edad" id="edad"></div>
+            <br>
+            <div><b>Ingresa tu altura:</b><input type="text" name="altura" id="altura"></div>
+            <br>
+            <div><b>Ingresa tu peso: </b>  <input type="text" name="peso" id="peso"></div>
+            
+            <br>
+            <div><h3><b>Ingresa la cantidad de dias que va arealizar la rutina (1-7): </b></h3>
+                <br>  <input type="text" name="dias" id="dias"></div>
+            <br> 
+            
+            
+            
+            <br><!-- espacio -->
+            
+            <h3> Seleciona que parte de tu cuerpo deseas trabajar:</h3>
+            
+            <select id="figura" name="figura">
+            <option value="1" name="pecho" id="pecho">pecho</option>
+            <option value="2" name="espalda" id="espalda">espalda</option>
+            <option value="3" name="hombros" id="hombros">hombros</option>
+            <option value="4" name="biceps" id="biceps">biceps</option>
+            <option value="5" name="abdominales" id="abdominales">abdominales</option>
+            <option value="6" name="gluteos" id="gluteos">glúteos</option>
+            </select>
+            
+            <br>
+            <br>
+            
+            <input type="submit">
+            
+        </form>
+        
+        </div>
+    </body>
+</html>

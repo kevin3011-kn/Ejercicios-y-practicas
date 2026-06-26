@@ -1,0 +1,167 @@
+<! DOCTYPE html>
+<html>
+    <head>
+		<link href="estilos.css" rel="stylesheet" type="text/css">
+        	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+		<title>Documento</title>
+		<script type="text/javascript" src="funciones.js"></script>
+    </head>
+
+<h1> Resumen de Registro <br> <img src="icono.JPEG" align ="center" high ="100" width="100"></h1>
+   
+ <body onload=Escribir()>
+
+		<form id="frmPersonal" method="get" action="directorio.html">
+		<div style="display: flex; justify-content: center;">
+<table >
+
+		<tr>
+			<td align = "center" colspan = "11" bgcolor="#a0adc9 " >
+
+				 Informacion de la empresa  </td>
+		</tr>
+
+		<tr> 
+			<td> Nombre de la empresa</td>
+			<td bgcolor="white"> <div id="div_nombre1">&nbsp;</div></td>
+			<td></td>
+			<td> Direccion de su negocio</td> 
+			<td bgcolor="white" colspan="2"><div id="div_direccion1">&nbsp;</div></td>
+			<td> Barrio </td>
+			<td bgcolor="white" colspan="2"><div id="div_barrio1">&nbsp;</div></td>
+			<td> NIT </td>
+			<td bgcolor="white"><div id="div_nit1">&nbsp;</div></td>
+
+
+
+		</tr>
+
+		<tr>
+			<td align = "center" colspan ="11"  bgcolor="#a0adc9 " >
+			 Informacion de contacto
+			</td>
+		</tr>
+
+		
+
+		<tr >
+
+			<td> Telefono Fijo</td> 
+			<td bgcolor="white"><div id="div_tel8">&nbsp;</div></td>
+			<td></td>
+
+			<td> Telefono Móvil</td> 
+			<td bgcolor="white"><div id="div_tel2">&nbsp;</div></td>
+			<td></td>
+			<td>Otros Telefonos:</td>
+			<td bgcolor="white"><div id="div_tel3">&nbsp;</div></td>
+			<td></td>
+			<td> Fax</td> 
+			<td bgcolor="white"><div id="div_fax1">&nbsp;</div></td>
+			
+
+
+
+		</tr>
+		
+		
+		
+		<tr >
+
+			<td> Correo electronico</td> 
+			<td colspan="3" bgcolor="white"><div id="div_correo1">&nbsp;</div></td>
+			<td></td>
+			<td> Segundo Correo electronico </td>
+			<td colspan="3" bgcolor="white"><div id="div_correo2">&nbsp;</div></td>
+
+
+		</tr>
+
+		<tr >
+
+			<td> Pagina web</td> 
+			<td colspan="3"  bgcolor="white"><div id="div_pagina1">&nbsp;</div></td>
+			<td></td>
+			<td> Otras paginas Web relacionadas con su negocio</td>
+			<td colspan="3"  bgcolor="white"><div id="div_pagina2">&nbsp;</div></td>
+
+
+		</tr> 
+
+		<tr >
+
+			<td> Horario</td> 
+			<td bgcolor="white"><div id="div_horario1">&nbsp;</div></td>
+			<td></td>
+			<td> A que sector va dirigido </td>
+			<td bgcolor="white"><div id="div_sector1">&nbsp;</div></td>
+			<td></td>
+			<td> Que tipo de producto se va a vender</td>
+			<td bgcolor="white"><div id="div_tipo1">&nbsp;</div></td>
+			
+
+		</tr>
+		<tr>
+			<td align = "center" colspan ="11"  bgcolor="#a0adc9" >
+			 Informacion de contacto de la persona a cargo 
+			</td>
+		</tr>
+
+		
+
+		<tr >
+
+			<td> Nombre </td>
+			<td bgcolor="white" > <div id="div_nombre2">&nbsp;</div></td>
+			<td> Direccion de ubicacion</td> 
+			<td bgcolor="white"><div id="div_direccion2">&nbsp;</div></td>
+			<td> Barrio </td>
+			<td bgcolor="white"><div id="div_barrio2">&nbsp;</div></td>
+			<td> Numero de documento</td>
+			<td bgcolor="white"><div id="div_cedula1">&nbsp;</div></td>
+		</tr>
+		<tr>
+
+			<td> Telefono Fijo</td> 
+			<td bgcolor="white"><div id="div_tel4">&nbsp;</div></td>
+			<td> Telefono Móvil</td> 
+			<td bgcolor="white"><div id="div_tel5">&nbsp;</div></td>
+			<td>correo</td>
+			<td bgcolor="white"><div id="div_correo5">&nbsp;</div></td>
+		</tr>
+		<tr>
+			<td> cargo</td> 
+			<td bgcolor="white"><div id="div_cargo1">&nbsp;</div></td>
+			
+		</tr>
+
+		<tr>
+			<td align = "center" colspan ="11"  bgcolor="#a0adc9 " >
+			 Descripcion de la Empresa
+			</td>
+		</tr>
+		<tr>
+
+			<td> Realice una breve descripcion de su empresa</td> 
+			<td colspan ="3" bgcolor="white"><div id="div_descripcion1">&nbsp;</div></td>
+
+			<td></td>
+
+			<td> Mencione los servicios que va a brindar su empresa</td> 
+			<td colspan ="3" bgcolor="white"><div id="div_servicios1">&nbsp;</div></td>
+	
+		</tr>
+		<tr> 	
+			<td colspan="11">
+				<br>
+			</td>
+		</tr>
+		<tr>
+			<td bgcolor="white" colspan="5"><button class ="btn" type= "submit"> <a href="directorio.html">volver</a>  </button> </td>
+			<br>
+			<td bgcolor="white" colspan="6"><button class ="btn" type= "submit"> <a href="directorio.html">generar PDF</a>  </button></td>
+		</tr>
+	</table>
+		
+    </body>
+</html>
